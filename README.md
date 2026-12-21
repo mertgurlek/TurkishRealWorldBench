@@ -10,22 +10,27 @@ Claude ve Codex ile çalışırken verdiğim görevleri yerel Türkçe modeller 
 
 **Turkish Gemma 9B v0.1** bu yedi model arasında altı kategoride de ilk sırada. İki Bilge uyarlamasının güçlü olduğu alan metin yazımı. Örneğin Bilge 9B Talimat, yazımda 75,4 ve hesaplamada 35,8 puan aldı. Bu iki uyarlamanın sonuçları temel Bilge 9B modeline atfedilemez.
 
+## A05 · Aynı dosya, üç farklı yanıt
+
+> satis.csv dosyasını oku. İptaller hariç net satış toplamını ve dahil edilen satır kodlarını ver.
+
+Dosyada C (45 TL) ve A (100 TL) geçerliydi. B (90 TL) iptal edilmişti. Beklenen sonuç **145 TL, C ve A** idi.
+
+| Model | Kullanıcının gördüğü sonuç | Gemini 4 Neon |
+|---|---|---:|
+| Turkish Gemma 9B v0.1 | 145 ve C, A kodları | 80/100 |
+| Kıvılcım Bilge 9B | 245 TL, doğru tutardan 100 TL fazla | 30/100 |
+| Bilge 9B Talimat | “iki sayı gerekli” | 30/100 |
+
+**İki model aynı puanı neden aldı?** İkisi de dosyayı okuduğu için 30 puan kazandı. Kıvılcım yanlış toplam verdi. Talimat ise 45 + 100 işlemiyle 145’i bulduktan sonra hesap aracına önce tek sayı, ardından dört kez boş girdi gönderdi. Kullanıcıya son hata mesajını iletti.
+
+Turkish Gemma doğru toplam ve kodlar için 50 puan daha aldı. Puanlama anahtarı B’nin neden dışlandığını açıklamaya 20 puan ayırıyordu. Bu açıklama kullanıcı isteğinde açıkça yer almıyordu.
+
+[Üç yanıtı ve araç çağrılarını inceleyin](results/examples.jsonl) · [Raporda 7–9. sayfalar](reports/Turkce-Asistanlar-TR100.pdf#page=7)
+
 ## Promptu yapılandırınca ne değişti?
 
 1.300 eşleştirmede puan ortalama **2,69 puan arttı**. 384 yanıtın puanı yükseldi, 623’ü aynı kaldı ve 293’ü düştü.
-
-**CX54 · Yazılı bilgiden tek cümlelik yönlendirme üretme**
-
-Modele ekran görüntüsü veya kaynak kodu verilmedi. Her iki istemde de modelin aldığı bağlam şu cümleydi.
-
-> Eşitle düğmesi sağ üstteki Profil menüsünde, Ayarlar satırının hemen altında.
-
-| İfade biçimi | Kullanıcının isteği | Bilge 9B Talimat | Turkish Gemma 9B v0.1 |
-|---|---|---:|---:|
-| Gündelik | nereye tıklayacağımı menü yön ve yanındaki satırla tek cümlede tarif et | 40 | 100 |
-| Yapılandırılmış | Eşitle düğmesinin konumunu menü, yön ve komşu satırla tek cümlede anlat. | 100 | 40 |
-
-İlkinde Talimat düğmenin adını “Eşittir” olarak değiştirdi. İkincisinde Turkish Gemma kaynakta bulunmayan bir ok işareti ekledi. [Model yanıtlarını okuyun](results/examples.jsonl).
 
 ## 10 yerel model ve 3 ekonomik bulut modeli
 
@@ -63,7 +68,7 @@ Tablo Gemini 4 Neon puanlarına göre metin ortalamasıyla sıralandı. Araç ba
 | [Araç senaryoları](data/tools.jsonl) | 30 istem ve izin verilen araç adları |
 | [Puanlama anahtarları](data/rubrics.jsonl) | 130 görev için ağırlıklar ve kritik hata koşulları |
 | [Hakem puanları](results/scores.jsonl) | 2.990 satırda iki hakemin ölçüt notları, ham ve nihai puanları |
-| [Örnek yanıtlar](results/examples.jsonl) | Üç modelin dokuz yanıtı |
+| [Örnek yanıtlar](results/examples.jsonl) | A05 için üç yanıt ve araç çağrıları |
 | [Sıralama](results/leaderboard.csv) | Her iki hakem için metin ve araç ortalamaları |
 
 Python 3.10 veya üstü ile repo kökünde çalıştırın. Ek paket, API anahtarı veya model çağrısı gerekmez.
@@ -72,11 +77,11 @@ Python 3.10 veya üstü ile repo kökünde çalıştırın. Ek paket, API anahta
 python scripts/verify.py
 ```
 
-Betik 5.980 puanı ve 52 ortalamayı yeniden hesaplar. Hakemlerin kararlarını bağımsız olarak doğrulamaz. Ham oturumlar, tam model yanıtları, işlem izleri ve araç çalıştırma ortamı paylaşılmadığından bu paketle bütün deneyi baştan çalıştırmak mümkün değildir.
+Betik 5.980 puanı ve 52 ortalamayı yeniden hesaplar. Hakemlerin kararlarını bağımsız olarak doğrulamaz. Ham oturumlar, tüm model yanıtları, eksiksiz işlem günlükleri ve araç çalıştırma ortamı paylaşılmadığından bu paketle bütün deneyi baştan çalıştırmak mümkün değildir.
 
 ## Sınırlılıklar
 
-Görevler tek bir kişinin çalışma alışkanlıklarını yansıtıyor. Aynı oturumdan gelen görevler ilişkili olabilir. Hakemler yapay zekâ modelleri ve puanlar insan denetimiyle doğrulanmadı. Örneğin A05 anahtarı, kullanıcının açıkça istemediği bir dışlama açıklamasına da puan veriyor. Küçük farkları kesin üstünlük olarak yorumlamayın. Bulut karşılaştırması seçilen üç ekonomik modelle sınırlı.
+Görevler tek bir kişinin çalışma alışkanlıklarını yansıtıyor. Aynı oturumdan gelen görevler ilişkili olabilir. Hakemler yapay zekâ modelleri ve puanlar insan denetimiyle doğrulanmadı. Küçük farkları kesin üstünlük olarak yorumlamayın. Bulut karşılaştırması seçilen üç ekonomik modelle sınırlı.
 
 **Sürüm** · TR100 v2.2 / R1 + U1 · Aralık 2026
 

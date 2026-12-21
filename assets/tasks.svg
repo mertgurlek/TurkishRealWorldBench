@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 544" font-family="Arial,sans-serif" fill="#eef6fc"><rect width="1120" height="544" rx="18" fill="#0e1724"/>
+<text x="30" y="48" font-size="30" font-weight="600" fill="#edf6ff" text-anchor="start">TR100   /   YTÜ COSMOS ve Bilge</text>
+<text x="1088" y="48" font-size="18" font-weight="600" fill="#a7becf" text-anchor="end">Gemini 4 Neon   ·   100 üzerinden</text>
+<text x="372" y="98" font-size="17" font-weight="600" fill="#bfcedc" text-anchor="middle">Metin yazma</text>
+<text x="372" y="122" font-size="15" font-weight="600" fill="#9eb1bf" text-anchor="middle">16 görev</text>
+<text x="502" y="98" font-size="17" font-weight="600" fill="#bfcedc" text-anchor="middle">İş planlama</text>
+<text x="502" y="122" font-size="15" font-weight="600" fill="#9eb1bf" text-anchor="middle">13 görev</text>
+<text x="632" y="98" font-size="17" font-weight="600" fill="#bfcedc" text-anchor="middle">Dönüştürme</text>
+<text x="632" y="122" font-size="15" font-weight="600" fill="#9eb1bf" text-anchor="middle">13 görev</text>
+<text x="762" y="98" font-size="17" font-weight="600" fill="#bfcedc" text-anchor="middle">Çıkarım</text>
+<text x="762" y="122" font-size="15" font-weight="600" fill="#9eb1bf" text-anchor="middle">20 görev</text>
+<text x="892" y="98" font-size="17" font-weight="600" fill="#bfcedc" text-anchor="middle">Seçim</text>
+<text x="892" y="122" font-size="15" font-weight="600" fill="#9eb1bf" text-anchor="middle">20 görev</text>
+<text x="1022" y="98" font-size="17" font-weight="600" fill="#bfcedc" text-anchor="middle">Hesaplama</text>
+<text x="1022" y="122" font-size="15" font-weight="600" fill="#9eb1bf" text-anchor="middle">18 görev</text>
+<text x="30" y="175" font-size="21" font-weight="600" fill="#65dfcb" text-anchor="start">Turkish Gemma 9B v0.1</text>
+<rect x="310" y="144" width="124" height="47" rx="5" fill="#0e594f"/>
+<text x="372" y="175" font-size="22" font-weight="600" fill="white" text-anchor="middle">86,7</text>
+<rect x="440" y="144" width="124" height="47" rx="5" fill="#207767"/>
+<text x="502" y="175" font-size="22" font-weight="600" fill="white" text-anchor="middle">80,0</text>
+<rect x="570" y="144" width="124" height="47" rx="5" fill="#207767"/>
+<text x="632" y="175" font-size="22" font-weight="600" fill="white" text-anchor="middle">76,9</text>
+<rect x="700" y="144" width="124" height="47" rx="5" fill="#207767"/>
+<text x="762" y="175" font-size="22" font-weight="600" fill="white" text-anchor="middle">72,0</text>
+<rect x="830" y="144" width="124" height="47" rx="5" fill="#207767"/>
+<text x="892" y="175" font-size="22" font-weight="600" fill="white" text-anchor="middle">70,7</text>
+<rect x="960" y="144" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="1022" y="175" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">67,7</text>
+<text x="30" y="228" font-size="21" font-weight="600" fill="#65dfcb" text-anchor="start">Turkish Gemma 9B T1</text>
+<rect x="310" y="197" width="124" height="47" rx="5" fill="#0e594f"/>
+<text x="372" y="228" font-size="22" font-weight="600" fill="white" text-anchor="middle">85,9</text>
+<rect x="440" y="197" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="502" y="228" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">55,9</text>
+<rect x="570" y="197" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="632" y="228" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">64,1</text>
+<rect x="700" y="197" width="124" height="47" rx="5" fill="#207767"/>
+<text x="762" y="228" font-size="22" font-weight="600" fill="white" text-anchor="middle">69,7</text>
+<rect x="830" y="197" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="892" y="228" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">59,3</text>
+<rect x="960" y="197" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="1022" y="228" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">27,2</text>
+<text x="30" y="281" font-size="21" font-weight="600" fill="#65dfcb" text-anchor="start">CulTURLU 4B</text>
+<rect x="310" y="250" width="124" height="47" rx="5" fill="#207767"/>
+<text x="372" y="281" font-size="22" font-weight="600" fill="white" text-anchor="middle">70,8</text>
+<rect x="440" y="250" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="502" y="281" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">34,9</text>
+<rect x="570" y="250" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="632" y="281" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">51,6</text>
+<rect x="700" y="250" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="762" y="281" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">42,8</text>
+<rect x="830" y="250" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="892" y="281" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">36,8</text>
+<rect x="960" y="250" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="1022" y="281" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">29,0</text>
+<text x="30" y="334" font-size="21" font-weight="600" fill="#65dfcb" text-anchor="start">CulTURLU E2B</text>
+<rect x="310" y="303" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="372" y="334" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">48,3</text>
+<rect x="440" y="303" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="502" y="334" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">25,5</text>
+<rect x="570" y="303" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="632" y="334" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">47,9</text>
+<rect x="700" y="303" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="762" y="334" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">30,2</text>
+<rect x="830" y="303" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="892" y="334" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">29,0</text>
+<rect x="960" y="303" width="124" height="47" rx="5" fill="#edfaf5"/>
+<text x="1022" y="334" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">16,3</text>
+<text x="30" y="387" font-size="21" font-weight="600" fill="#65dfcb" text-anchor="start">CulTURLU 1B</text>
+<rect x="310" y="356" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="372" y="387" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">37,3</text>
+<rect x="440" y="356" width="124" height="47" rx="5" fill="#edfaf5"/>
+<text x="502" y="387" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">14,0</text>
+<rect x="570" y="356" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="632" y="387" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">18,9</text>
+<rect x="700" y="356" width="124" height="47" rx="5" fill="#edfaf5"/>
+<text x="762" y="387" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">10,1</text>
+<rect x="830" y="356" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="892" y="387" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">21,8</text>
+<rect x="960" y="356" width="124" height="47" rx="5" fill="#edfaf5"/>
+<text x="1022" y="387" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">5,1</text>
+<text x="30" y="440" font-size="21" font-weight="600" fill="#ffae82" text-anchor="start">Bilge 9B Talimat</text>
+<rect x="310" y="409" width="124" height="47" rx="5" fill="#207767"/>
+<text x="372" y="440" font-size="22" font-weight="600" fill="white" text-anchor="middle">75,4</text>
+<rect x="440" y="409" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="502" y="440" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">45,3</text>
+<rect x="570" y="409" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="632" y="440" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">53,6</text>
+<rect x="700" y="409" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="762" y="440" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">56,2</text>
+<rect x="830" y="409" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="892" y="440" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">42,3</text>
+<rect x="960" y="409" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="1022" y="440" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">35,8</text>
+<text x="30" y="493" font-size="21" font-weight="600" fill="#ffae82" text-anchor="start">Kıvılcım Bilge 9B</text>
+<rect x="310" y="462" width="124" height="47" rx="5" fill="#207767"/>
+<text x="372" y="493" font-size="22" font-weight="600" fill="white" text-anchor="middle">72,7</text>
+<rect x="440" y="462" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="502" y="493" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">36,9</text>
+<rect x="570" y="462" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="632" y="493" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">43,7</text>
+<rect x="700" y="462" width="124" height="47" rx="5" fill="#52b5a5"/>
+<text x="762" y="493" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">62,7</text>
+<rect x="830" y="462" width="124" height="47" rx="5" fill="#85d5c2"/>
+<text x="892" y="493" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">42,2</text>
+<rect x="960" y="462" width="124" height="47" rx="5" fill="#c3ecdf"/>
+<text x="1022" y="493" font-size="22" font-weight="600" fill="#092829" text-anchor="middle">26,9</text>
+</svg>

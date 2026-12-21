@@ -1,0 +1,16 @@
+.env*
+*.log
+*.key
+*.pem
+*.sqlite*
+*.zip
+*.gguf
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+private/
+raw/
+sessions/
+logs/
+tmp/

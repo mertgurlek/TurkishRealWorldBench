@@ -2,11 +2,13 @@
 
 [Turkish overview](../README.md) · [Leaderboard](../results/leaderboard.csv) · [Full report in Turkish](../reports/Turkce-Asistanlar-TR100.pdf)
 
-TR100 compares 10 local models and three low-cost cloud models on Turkish tasks adapted from 71 personal Claude and Codex sessions. The 100 text tasks use two independent prompt forms each. Another 30 scenarios test tool use through a shared JSON interface.
+In TR100, we compare 10 local models and three low-cost cloud models on Turkish tasks adapted from 71 personal Claude and Codex sessions. The 100 text tasks use two independent prompt forms each. Another 30 scenarios test tool use through a shared JSON interface.
 
 DeepSeek V4.1 Flash 1214 had the highest mean text score (94.83), while GPT-6 Luna led tool use (95.42). Among local models, Turkish Gemma 9B v0.1 led text (74.98) and Qwen3.5 9B led tool use (48.83). The two Bilge variants are community adaptations. Their scores do not describe the base model.
 
 Across 1,300 paired comparisons, switching to structured prompts raised the mean by 2.69 points. Scores rose in 384 pairs, stayed the same in 623 and fell in 293.
+
+Rabia İnci Eryılmaz conducted the statistical analyses.
 
 ## What happened after the calculation?
 

@@ -4,7 +4,9 @@
 
 [Etkileşimli araştırma](https://mertgurlek.com/tr100) · [Bir sayfalık özet](reports/TR100-Kisa-Ozet.pdf) · [Araştırma raporu](reports/Turkce-Asistanlar-TR100.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [Puan tablosu](results/leaderboard.csv) · [English](docs/English.md)
 
-Claude ve Codex ile çalışırken verdiğim görevleri yerel Türkçe modeller ne kadar iyi yapabiliyor? Bunu ölçmek için 71 oturumdan 100 görev uyarladım. Her görevi hem gündelik bir mesaj hem de yapılandırılmış bir prompt olarak sordum. Dosya okuma, web araştırması ve işlem doğrulama gibi işler için 30 ayrı araç senaryosu ekledim.
+Claude ve Codex oturumlarındaki görevleri yerel Türkçe modeller ne kadar iyi yapabiliyor? Bunu ölçmek için 71 oturumdan 100 görev uyarladık. Her görevi hem gündelik bir mesaj hem de yapılandırılmış bir prompt olarak sorduk. Dosya okuma, web araştırması ve işlem doğrulama gibi işler için 30 ayrı araç senaryosu ekledik.
+
+İstatistiksel analizleri Rabia İnci Eryılmaz yaptı.
 
 ![Altı görev türünde beş YTÜ COSMOS modeli ve iki Bilge uyarlamasının metin puanları](assets/tasks.svg)
 
@@ -52,10 +54,10 @@ Tablo Gemini 4 Neon puanlarına göre metin ortalamasıyla sıralandı. Araç ba
 | CulTURLU 1B | Yerel | 17,57 | 9,00 |
 | Kumru 2B | Yerel | 10,80 | 10,17 |
 
-## Nasıl ölçtüm?
+## Nasıl ölçtük?
 
-1. **Görev seçimi.** Claude ve Codex oturumlarından 50’şer görev uyarladım. Pilot oturumları ve eski yanıtları dışarıda bıraktım. İsimleri ve sayıları değiştirdim. Zorluk etiketleri benim sınıflandırmama dayanıyor. 35 kolay, 50 orta ve 15 zor görev var.
-2. **Metin.** Her model 100 görevi iki ayrı bağlamda yanıtladı. Çıktıyı 2.048 token ile sınırladım. Yerel modeller sırayla çalıştı. İki sürümün ortalamasını alıp 100 görevi eşit ağırlıkla birleştirdim.
+1. **Görev seçimi.** Claude ve Codex oturumlarından 50’şer görev uyarladık. Pilot oturumları ve eski yanıtları dışarıda bıraktık. İsimleri ve sayıları değiştirdik. Zorluk etiketleri bizim sınıflandırmamıza dayanıyor. 35 kolay, 50 orta ve 15 zor görev var.
+2. **Metin.** Her model 100 görevi iki ayrı bağlamda yanıtladı. Çıktıyı 2.048 token ile sınırladık. Yerel modeller sırayla çalıştı. İki sürümün ortalamasını alıp 100 görevi eşit ağırlıkla birleştirdik.
 3. **Araçlar.** Her model 30 senaryoda ortak bir JSON biçimiyle en fazla yedi çağrı yapabildi. Üç senaryoda kontrollü canlı web erişimi vardı. İşlem kanıtı 30, sonuç 50 ve iletişim 20 puan değerindeydi.
 4. **Kör değerlendirme.** Gemini 4 Neon ve GPT-6.1 Terra, model adlarını görmeden bağımsız puan verdi. Aynı görev kimliğinde aynı değerlendirme girdisi tekrarlandığında aynı hakem notları kullanıldı. 2.990 satırda 2.898 benzersiz girdi bulunuyor.
 5. **Puanlama.** Metin görevlerinde toplam 412 ölçüt var. Her ölçütün 0–4 arasındaki notu ağırlığıyla çarpılıp dörde bölünüyor. Toplam puana kritik hata kuralları uygulanıyor. [Hakem yönergeleri](docs/grading.md) ve [veri sözlüğü](docs/data.md) ayrıntıları içeriyor.

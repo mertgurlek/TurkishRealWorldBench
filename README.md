@@ -2,7 +2,7 @@
 
 **13 model · 100 Türkçe görev · 30 araç senaryosu · 2.990 sonuç**
 
-[Bir sayfalık özet](reports/TR100-Kisa-Ozet.pdf) · [Araştırma raporu](reports/Turkce-Asistanlar-TR100.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [Puan tablosu](results/leaderboard.csv) · [English](docs/English.md)
+[Etkileşimli araştırma](https://mertgurlek.com/tr100) · [Bir sayfalık özet](reports/TR100-Kisa-Ozet.pdf) · [Araştırma raporu](reports/Turkce-Asistanlar-TR100.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [Puan tablosu](results/leaderboard.csv) · [English](docs/English.md)
 
 Claude ve Codex ile çalışırken verdiğim görevleri yerel Türkçe modeller ne kadar iyi yapabiliyor? Bunu ölçmek için 71 oturumdan 100 görev uyarladım. Her görevi hem gündelik bir mesaj hem de yapılandırılmış bir prompt olarak sordum. Dosya okuma, web araştırması ve işlem doğrulama gibi işler için 30 ayrı araç senaryosu ekledim.
 
@@ -14,7 +14,9 @@ Claude ve Codex ile çalışırken verdiğim görevleri yerel Türkçe modeller 
 
 1.300 eşleştirmede puan ortalama **2,69 puan arttı**. 384 yanıtın puanı yükseldi, 623’ü aynı kaldı ve 293’ü düştü.
 
-**CX54 · Bir düğmenin yerini tarif etme**
+**CX54 · Yazılı bilgiden tek cümlelik yönlendirme üretme**
+
+Modele ekran görüntüsü veya kaynak kodu verilmedi. Her iki istemde de modelin aldığı bağlam şu cümleydi.
 
 > Eşitle düğmesi sağ üstteki Profil menüsünde, Ayarlar satırının hemen altında.
 

@@ -1,6 +1,6 @@
 # TurkishRealWorldBench · TR100
 
-**I · 13 model, 100 Türkçe görev ve 30 araç senaryosu　/　II · 6 model, 12 görev ve 72 karşılaştırma**
+**I · 13 model, 100 Türkçe görev ve 30 araç senaryosu　/　II · 13 model, 12 görev ve 156 karşılaştırma**
 
 [Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [İki bölümün raporu · 26 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
 
@@ -8,28 +8,41 @@
 
 [Tek Mesaj ile Çok Turlu Diyalog (4 Tur) sonuçlarını karşılaştırın](https://www.mertgurlek.com/tr100#karsilastirma) · [Denetim bulguları ve yeniden hesaplama](docs/audit.md)
 
-**Denetim güncellemesi.** 5.980 puanın hesapları ve 96 kod tesliminin yeniden yürütme sonuçları kayıtlarla eşleşti. İki hakem 408 kayıtta en az 20 puan ayrıştı. Görev başına en yüksek farkı taşıyan 130 örneği ayrıca inceledik. Puanları değiştirmedik. 390 araç kaydının 62’sinde en az bir girişim engellendi. Bu kayıtlar 10 ayrı senaryoya ait.
+**Denetim güncellemesi.** 5.980 puanın hesapları ve ilk altı modelin 96 kod tesliminin yeniden yürütme sonuçları kayıtlarla eşleşti. İki hakem 408 kayıtta en az 20 puan ayrıştı. Görev başına en yüksek farkı taşıyan 130 örneği ayrıca inceledik. Puanları değiştirmedik. 390 araç kaydının 62’sinde en az bir girişim engellendi. Bu kayıtlar 10 ayrı senaryoya ait.
 
 ## II · Çok Turlu Diyalog ve Bağlam Koruma Performansı
 
 Tek Mesaj koşulunda tüm gereksinimleri birlikte verdik. Çok Turlu Diyalog (4 Tur) koşulunda aynı gereksinimleri tek konuşmada adım adım ilettik. Her tur bir kullanıcı mesajı ve modelin yanıtından oluştu.
 
-Aynı gereksinimleri tek mesajda ve dört turda verdiğimizde yerel modellerin sırası değişti. Tek mesajda Turkish Gemma, dört turda Qwen öne çıktı. Dört turlu iki editör görevinde Bilge Talimat 63,13 ile yerel modellerin en yüksek ortalamasını aldı.
+13 modelin her birine sekiz kod, iki mimari ve iki editör görevi verdik. Her görevi iki ayrı konuşmada uyguladık. Böylece 156 eşleşme ve tekrarlar hariç 780 model mesajı elde ettik. Her görev eşit ağırlıkta. Dört turda toplam yanıt bütçesi daha yüksekti.
 
 | Model | Tek Mesaj | Çok Turlu Diyalog (4 Tur) | Fark |
 |---|---:|---:|---:|
-| GPT-6 Luna | 94,27 | 93,75 | −0,52 |
-| Claude Haiku 5.5 | 89,79 | 83,46 | −6,33 |
+| GPT-6 Luna | 94,27 | 93,75 | -0,52 |
+| Claude Haiku 5.5 | 89,79 | 83,46 | -6,33 |
+| DeepSeek V4.1 Flash 1214 | 80,83 | 77,97 | -2,86 |
 | Qwen3.5 9B | 41,72 | 57,64 | +15,92 |
-| Turkish Gemma 9B v0.1 | 44,06 | 37,49 | −6,58 |
+| Turkish Gemma 9B T1 | 19,27 | 44,01 | +24,74 |
+| Turkish Gemma 9B v0.1 | 44,06 | 37,49 | -6,58 |
+| Gemma 3 4B IT | 25,47 | 28,55 | +3,09 |
+| CulTURLU 4B | 30,57 | 27,17 | -3,40 |
 | Bilge 9B Talimat | 10,99 | 23,85 | +12,86 |
 | Kıvılcım Bilge 9B | 12,76 | 17,53 | +4,77 |
+| CulTURLU 1B | 3,54 | 9,52 | +5,98 |
+| CulTURLU E2B | 6,82 | 8,39 | +1,56 |
+| Kumru 2B | 2,76 | 3,05 | +0,29 |
 
-Kodda son teslimi, mimaride geçerli kararların tamamını, editör rollerinde her turun talimatlara uyumunu değerlendirdik. İki bölümde görevler, bütçeler ve hakemler farklı. Bu yüzden puanları ayrı sunuyoruz.
+Sonnet 5.6 kodun son hâlini, geçerli mimari kararların tamamını ve editörlerin her turdaki talimat uyumunu puanladı.
 
-[Yöntem ve veriler](docs/workflows.md) · [Ortak altı model](results/TR100-comparison.csv) · [72 eşleşme](results/TR100-72.csv) · [48 rol yanıtı](results/TR100-48.csv)
+[13 model](results/TR100-comparison.csv) · [156 eşleşme](results/TR100-156.csv) · [104 editör yanıtı](results/TR100-104.csv) · [Hakem notları](results/workflows.jsonl)
 
-Kodda son teslim, mimaride konuşmanın tamamı, editör görevlerinde tur ortalaması esas alındı. Dört turda toplam üretim hakkı daha fazlaydı. Sınıra takılan 33 yerel konuşma daha yüksek sınır ve tekrar kontrolüyle yeniden üretildi.
+### Kodlama ve yanıt sınırı
+
+208 kod tesliminde çalışabilirliği, fonksiyon doğruluğunu ve üretim güvenilirliğini ayrı ölçtük. İlk koşulda hedef 2.048 tokendı. Sınıra ulaşan 76 yerel konuşmayı 8.192 token üst sınırı ve otomatik tekrar kontrolüyle yeniden tamamladık. Bağlama sığmayan 1 konuşmada ilk puanı koruduk. T1’in ilk aşamada boş kalan 35 yanıtının 19 tanesinde ikinci koşulda görünür metin oluştu. Bu sayı kodun doğruluğunu göstermez.
+
+[Üç ölçütte sıralamalar](results/TR100-code-ranking.csv) · [İlk teslimler](results/TR100-code-baseline.csv) · [Güncel teslimler](results/TR100-code-updated.csv) · [Tekrarlanan kod konuşmaları](results/TR100-code-pairs.csv)
+
+[Yöntem ve sınırlılıklar](docs/workflows.md)
 
 ## I · Metin ve araç kullanımı
 
@@ -109,15 +122,18 @@ Python 3.10 veya üstü ile repo kökünde çalıştırın. Ek paket, API anahta
 ```bash
 python scripts/verify.py
 python scripts/verify_workflows.py
+python scripts/verify_code_metrics.py
 ```
 
 Betik 5.980 puanı ve 52 ortalamayı yeniden hesaplar. Hakemlerin kararlarını bağımsız olarak doğrulamaz. Ham oturumlar, tüm model yanıtları, eksiksiz işlem günlükleri ve araç çalıştırma ortamı paylaşılmadığından bu paketle bütün deneyi baştan çalıştırmak mümkün değildir.
+
+[Dosya doğrulama özetleri](SHA256SUMS) · İlk altı modelin arşivi [72 görev çifti](results/TR100-72.csv) ve [48 rol yanıtı](results/TR100-48.csv) içeriyor. Bu kayıtlar 13 modellik sonuçlara dahildir.
 
 ## Sınırlılıklar
 
 Görevler tek bir kişinin çalışma alışkanlıklarını yansıtıyor. Aynı oturumdan gelen görevler ilişkili olabilir. Hakemler yapay zekâ modelleri ve puanlar insan denetimiyle doğrulanmadı. Küçük farkları kesin üstünlük olarak yorumlamayın. Bulut karşılaştırması seçilen üç ekonomik modelle sınırlı.
 
-**Sürüm** · TR100 v2.2 / R1 + U1 + W1 · Aralık 2026
+**Sürüm** · TR100 v2.3 / R1 + U1 + W2 · Aralık 2026
 
 **Atıf** · mertgurlek (2026). *TurkishRealWorldBench — TR100*. [GitHub](https://github.com/mertgurlek/TurkishRealWorldBench)
 

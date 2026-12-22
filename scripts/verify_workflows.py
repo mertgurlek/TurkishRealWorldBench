@@ -38,11 +38,11 @@ def verify():
         raise RuntimeError("Run without -O")
     tasks = {t["id"]: t for t in rows("data/workflows.jsonl")}
     board = {r[0]: r for r in csv.reader((ROOT / "results/leaderboard.csv").read_text("utf8").splitlines())}
-    models = ["Luna", "Haiku", "Qwen", "TRGemma", "Talimat", "Bilge"]
-    pairs = table("TR100-72.csv")
-    roles = table("TR100-48.csv")
+    models = ['DeepSeek', 'Luna', 'Haiku', 'TRGemma', 'Qwen', 'T1', 'Talimat', 'Gemma4B', 'Bilge', 'Cult4', 'CultE2', 'Cult1', 'Kumru']
+    pairs = table("TR100-156.csv")
+    roles = table("TR100-104.csv")
     common = table("TR100-comparison.csv")
-    assert (len(tasks), len(pairs), len(roles), len(common)) == (12, 72, 48, 6)
+    assert (len(tasks), len(pairs), len(roles), len(common)) == (12, 156, 104, 13)
     by_pair = {(x[0], x[1]): x for x in pairs}
     by_turn = {(x[0], x[1], int(x[2])): x for x in roles}
     summaries = {x[0]: x for x in common}
@@ -68,7 +68,7 @@ def verify():
         assert record[10:12] == ["8192" if u in row["replay"] else "ana" for u in ("single", "multi")]
         repeats += len(row["replay"])
         scores[model, k] = a, b, final
-    assert len(scores) == 72 and repeats == 33
+    assert len(scores) == 156 and repeats == 76
     for model in models:
         name = board[model][1]
         values = [scores[model, k] for k in tasks]
@@ -77,7 +77,7 @@ def verify():
                   ({"K01","K02","K03","K04"}, {"K05","K06","K07","K08"}, {"M01","M02"}, {"P01","P02"})]
         expected = [*map(float, board[model][2:4]), single, old, final, final-single, *groups]
         assert summaries[name][1:] == list(map(rounded, expected)), name
-    print("OK | 12 tasks | 72 pairs | 48 role turns | 33 replays | 6 shared models")
+    print("OK | 12 tasks | 156 pairs | 104 role turns | 76 replays | 13 shared models")
 
 
 if __name__ == "__main__":

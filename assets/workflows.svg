@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="1000" height="825" fill="#fffef9"/>
 <text x="27" y="37" fill="#00695d" font-size="14" font-weight="700" text-anchor="start">TR100     /     İKİ BÖLÜMÜN GÖREV PUANLARI</text>
 <text x="27" y="81" fill="#13373b" font-size="32" font-weight="700" text-anchor="start">Aynı model, farklı işler</text>
-<text x="27" y="111" fill="#13373b" font-size="14" font-weight="400" text-anchor="start">Her hücre 100 üzerinden ortalama puanı gösterir. Koyu renk daha yüksek puan, çizgi o bölümde sınanmayan model anlamına gelir.</text>
+<text x="27" y="111" fill="#13373b" font-size="14" font-weight="400" text-anchor="start">Her hücre 100 üzerinden ortalama puanı gösterir. Koyu renk daha yüksek puanı gösterir. Tüm modeller iki bölümde de yer aldı.</text>
 <rect x="197" y="137" width="487" height="33" fill="#00695d"/>
 <text x="442" y="159" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">I    /    METİN VE ARAÇLAR    ·    GEMINI 4 NEON</text>
 <rect x="693" y="137" width="277" height="33" fill="#13373b"/>
@@ -79,14 +79,14 @@
 <text x="580" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">27,2</text>
 <rect x="617" y="269" width="67" height="29" fill="#cdeee8"/>
 <text x="650" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">12,4</text>
-<rect x="693" y="269" width="67" height="29" fill="#ebefed"/>
-<text x="726" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="763" y="269" width="67" height="29" fill="#ebefed"/>
-<text x="796" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="833" y="269" width="67" height="29" fill="#ebefed"/>
-<text x="866" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="903" y="269" width="67" height="29" fill="#ebefed"/>
-<text x="936" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
+<rect x="693" y="269" width="67" height="29" fill="#98ddcf"/>
+<text x="726" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">29,7</text>
+<rect x="763" y="269" width="67" height="29" fill="#3fbea5"/>
+<text x="796" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">58,3</text>
+<rect x="833" y="269" width="67" height="29" fill="#8fdacb"/>
+<text x="866" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">32,5</text>
+<rect x="903" y="269" width="67" height="29" fill="#47c2a9"/>
+<text x="936" y="289" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">55,6</text>
 <text x="27" y="321" fill="#00695d" font-size="13" font-weight="700" text-anchor="start">CulTURLU 4B</text>
 <rect x="197" y="301" width="67" height="29" fill="#339883"/>
 <text x="230" y="321" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">70,8</text>
@@ -102,14 +102,14 @@
 <text x="580" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">29,0</text>
 <rect x="617" y="301" width="67" height="29" fill="#9dded1"/>
 <text x="650" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">28,1</text>
-<rect x="693" y="301" width="67" height="29" fill="#ebefed"/>
-<text x="726" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="763" y="301" width="67" height="29" fill="#ebefed"/>
-<text x="796" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="833" y="301" width="67" height="29" fill="#ebefed"/>
-<text x="866" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="903" y="301" width="67" height="29" fill="#ebefed"/>
-<text x="936" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
+<rect x="693" y="301" width="67" height="29" fill="#caede6"/>
+<text x="726" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">13,4</text>
+<rect x="763" y="301" width="67" height="29" fill="#a7e2d6"/>
+<text x="796" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">24,7</text>
+<rect x="833" y="301" width="67" height="29" fill="#a2e0d4"/>
+<text x="866" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">26,3</text>
+<rect x="903" y="301" width="67" height="29" fill="#3db79f"/>
+<text x="936" y="321" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">60,5</text>
 <text x="27" y="353" fill="#00695d" font-size="13" font-weight="700" text-anchor="start">CulTURLU E2B</text>
 <rect x="197" y="333" width="67" height="29" fill="#5ec9b4"/>
 <text x="230" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">48,3</text>
@@ -125,14 +125,14 @@
 <text x="580" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">16,3</text>
 <rect x="617" y="333" width="67" height="29" fill="#c7ece5"/>
 <text x="650" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">14,4</text>
-<rect x="693" y="333" width="67" height="29" fill="#ebefed"/>
-<text x="726" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="763" y="333" width="67" height="29" fill="#ebefed"/>
-<text x="796" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="833" y="333" width="67" height="29" fill="#ebefed"/>
-<text x="866" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="903" y="333" width="67" height="29" fill="#ebefed"/>
-<text x="936" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
+<rect x="693" y="333" width="67" height="29" fill="#ddf4ef"/>
+<text x="726" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">7,2</text>
+<rect x="763" y="333" width="67" height="29" fill="#e3f6f2"/>
+<text x="796" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">5,3</text>
+<rect x="833" y="333" width="67" height="29" fill="#e2f5f2"/>
+<text x="866" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">5,6</text>
+<rect x="903" y="333" width="67" height="29" fill="#b7e7dd"/>
+<text x="936" y="353" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">19,7</text>
 <text x="27" y="385" fill="#00695d" font-size="13" font-weight="700" text-anchor="start">CulTURLU 1B</text>
 <rect x="197" y="365" width="67" height="29" fill="#80d5c4"/>
 <text x="230" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">37,3</text>
@@ -148,14 +148,14 @@
 <text x="580" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">5,1</text>
 <rect x="617" y="365" width="67" height="29" fill="#d8f2ed"/>
 <text x="650" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">9,0</text>
-<rect x="693" y="365" width="67" height="29" fill="#ebefed"/>
-<text x="726" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="763" y="365" width="67" height="29" fill="#ebefed"/>
-<text x="796" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="833" y="365" width="67" height="29" fill="#ebefed"/>
-<text x="866" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="903" y="365" width="67" height="29" fill="#ebefed"/>
-<text x="936" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
+<rect x="693" y="365" width="67" height="29" fill="#edf9f6"/>
+<text x="726" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">2,2</text>
+<rect x="763" y="365" width="67" height="29" fill="#e0f5f1"/>
+<text x="796" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">6,3</text>
+<rect x="833" y="365" width="67" height="29" fill="#dcf3ef"/>
+<text x="866" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">7,5</text>
+<rect x="903" y="365" width="67" height="29" fill="#8ed9ca"/>
+<text x="936" y="385" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">32,7</text>
 <text x="27" y="423" fill="#aa421e" font-size="13" font-weight="700" text-anchor="start">Bilge 9B Talimat</text>
 <rect x="197" y="403" width="67" height="29" fill="#2e8977"/>
 <text x="230" y="423" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">75,4</text>
@@ -240,14 +240,14 @@
 <text x="580" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">41,5</text>
 <rect x="617" y="505" width="67" height="29" fill="#a9e2d7"/>
 <text x="650" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">23,9</text>
-<rect x="693" y="505" width="67" height="29" fill="#ebefed"/>
-<text x="726" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="763" y="505" width="67" height="29" fill="#ebefed"/>
-<text x="796" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="833" y="505" width="67" height="29" fill="#ebefed"/>
-<text x="866" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="903" y="505" width="67" height="29" fill="#ebefed"/>
-<text x="936" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
+<rect x="693" y="505" width="67" height="29" fill="#c0eae1"/>
+<text x="726" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">16,7</text>
+<rect x="763" y="505" width="67" height="29" fill="#a0dfd3"/>
+<text x="796" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">27,0</text>
+<rect x="833" y="505" width="67" height="29" fill="#9cded1"/>
+<text x="866" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">28,1</text>
+<rect x="903" y="505" width="67" height="29" fill="#47c2a9"/>
+<text x="936" y="525" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">55,7</text>
 <text x="27" y="557" fill="#13373b" font-size="13" font-weight="700" text-anchor="start">Kumru 2B</text>
 <rect x="197" y="537" width="67" height="29" fill="#99ddcf"/>
 <text x="230" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">29,4</text>
@@ -263,14 +263,14 @@
 <text x="580" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">1,3</text>
 <rect x="617" y="537" width="67" height="29" fill="#d4f1eb"/>
 <text x="650" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">10,2</text>
-<rect x="693" y="537" width="67" height="29" fill="#ebefed"/>
-<text x="726" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="763" y="537" width="67" height="29" fill="#ebefed"/>
-<text x="796" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="833" y="537" width="67" height="29" fill="#ebefed"/>
-<text x="866" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="903" y="537" width="67" height="29" fill="#ebefed"/>
-<text x="936" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
+<rect x="693" y="537" width="67" height="29" fill="#f4fbfa"/>
+<text x="726" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">0,0</text>
+<rect x="763" y="537" width="67" height="29" fill="#f4fbfa"/>
+<text x="796" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">0,0</text>
+<rect x="833" y="537" width="67" height="29" fill="#e8f7f4"/>
+<text x="866" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">3,8</text>
+<rect x="903" y="537" width="67" height="29" fill="#c7ece5"/>
+<text x="936" y="557" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">14,5</text>
 <text x="27" y="595" fill="#13373b" font-size="13" font-weight="700" text-anchor="start">GPT-6 Luna</text>
 <rect x="197" y="575" width="67" height="29" fill="#17463d"/>
 <text x="230" y="595" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">97,2</text>
@@ -332,14 +332,14 @@
 <text x="580" y="659" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">97,4</text>
 <rect x="617" y="639" width="67" height="29" fill="#206053"/>
 <text x="650" y="659" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">88,8</text>
-<rect x="693" y="639" width="67" height="29" fill="#ebefed"/>
-<text x="726" y="659" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="763" y="639" width="67" height="29" fill="#ebefed"/>
-<text x="796" y="659" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="833" y="639" width="67" height="29" fill="#ebefed"/>
-<text x="866" y="659" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
-<rect x="903" y="639" width="67" height="29" fill="#ebefed"/>
-<text x="936" y="659" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
+<rect x="693" y="639" width="67" height="29" fill="#2d8876"/>
+<text x="726" y="659" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">75,8</text>
+<rect x="763" y="639" width="67" height="29" fill="#1e5a4e"/>
+<text x="796" y="659" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">90,8</text>
+<rect x="833" y="639" width="67" height="29" fill="#57c7b0"/>
+<text x="866" y="659" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">50,6</text>
+<rect x="903" y="639" width="67" height="29" fill="#256f60"/>
+<text x="936" y="659" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">84,1</text>
 <text x="27" y="711" fill="#00695d" font-size="16" font-weight="700" text-anchor="start">Nasıl okunmalı?</text>
 <text x="27" y="738" fill="#13373b" font-size="14" font-weight="400" text-anchor="start">Parantezler görev sayısını gösterir. İkinci bölümde Sonnet 5.6 ile kodun son hâlini, mimarinin tamamını ve her editör turunu değerlendirdik.</text>
 <text x="27" y="761" fill="#13373b" font-size="14" font-weight="400" text-anchor="start">Görevler ve hakemler farklı olduğu için sütunları birleştirmedik. İki mimari ve iki editör görevi genelleme yapmak için sınırlıdır.</text>

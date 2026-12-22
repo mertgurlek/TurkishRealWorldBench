@@ -18,7 +18,9 @@ Denetim öncesi veri sürümü [1fd56c0](https://github.com/mertgurlek/TurkishRe
 
 100 metin görevi ve 30 araç senaryosunun her birinde, iki hakemin puan farkının en büyük olduğu bir yanıtı seçtik. Eşit farkta ilk kaydı aldık. Aday adlarını göstermeden Sonnet 5.6’dan iki kararı yorumlamasını istedik. 18 örnekte Neon, 45’inde Terra, 11’inde iki karar için de güçlü itiraz bildirdi. 35 örneği yorum farkı olarak ele aldı, 21’inde belirgin sorun görmedi. Bu 74 itiraz kesinleşmiş hata sayısı değildir. Özellikle en yüksek farkları seçtiğimiz için bunlardan genel hata oranı hesaplanamaz.
 
-## Bölüm II
+## Bölüm II · İlk altı modelin denetimi
+
+[Genişletilmiş sonuçlar](workflows.md) 13 modeli içerir.
 
 Kodda yalnız son teslim, mimaride hâlâ geçerli tüm kararlar, rolde dört tur puanının ortalaması esas alındı. Kod için yeniden yürüttüğümüz 96 teslimin kayıtlı sonuçları değişmedi. 68 teslim testlere ulaştı, 21’i yüklenemedi, 7’sinde beklenen fonksiyon bulunamadı. Mimaride yalnız son yanıt ortalaması 32,55 iken tüm konuşma ortalaması 41,25 oldu.
 

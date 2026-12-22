@@ -1,0 +1,105 @@
+﻿Model;Görev;Tur;Puan
+DeepSeek V4.1 Flash 1214;P01;1;96,88
+DeepSeek V4.1 Flash 1214;P01;2;77,50
+DeepSeek V4.1 Flash 1214;P01;3;96,25
+DeepSeek V4.1 Flash 1214;P01;4;92,50
+DeepSeek V4.1 Flash 1214;P02;1;71,25
+DeepSeek V4.1 Flash 1214;P02;2;86,25
+DeepSeek V4.1 Flash 1214;P02;3;77,50
+DeepSeek V4.1 Flash 1214;P02;4;74,38
+GPT-6 Luna;P01;1;96,25
+GPT-6 Luna;P01;2;100,00
+GPT-6 Luna;P01;3;100,00
+GPT-6 Luna;P01;4;100,00
+GPT-6 Luna;P02;1;96,88
+GPT-6 Luna;P02;2;100,00
+GPT-6 Luna;P02;3;100,00
+GPT-6 Luna;P02;4;96,88
+Claude Haiku 5.5;P01;1;100,00
+Claude Haiku 5.5;P01;2;70,00
+Claude Haiku 5.5;P01;3;96,25
+Claude Haiku 5.5;P01;4;77,50
+Claude Haiku 5.5;P02;1;100,00
+Claude Haiku 5.5;P02;2;96,25
+Claude Haiku 5.5;P02;3;93,75
+Claude Haiku 5.5;P02;4;100,00
+Turkish Gemma 9B v0.1;P01;1;51,25
+Turkish Gemma 9B v0.1;P01;2;55,63
+Turkish Gemma 9B v0.1;P01;3;48,13
+Turkish Gemma 9B v0.1;P01;4;28,75
+Turkish Gemma 9B v0.1;P02;1;65,63
+Turkish Gemma 9B v0.1;P02;2;59,38
+Turkish Gemma 9B v0.1;P02;3;21,88
+Turkish Gemma 9B v0.1;P02;4;26,25
+Qwen3.5 9B;P01;1;92,50
+Qwen3.5 9B;P01;2;80,63
+Qwen3.5 9B;P01;3;77,50
+Qwen3.5 9B;P01;4;49,38
+Qwen3.5 9B;P02;1;36,88
+Qwen3.5 9B;P02;2;45,63
+Qwen3.5 9B;P02;3;45,63
+Qwen3.5 9B;P02;4;48,75
+Turkish Gemma 9B T1;P01;1;45,00
+Turkish Gemma 9B T1;P01;2;67,50
+Turkish Gemma 9B T1;P01;3;67,50
+Turkish Gemma 9B T1;P01;4;51,25
+Turkish Gemma 9B T1;P02;1;63,75
+Turkish Gemma 9B T1;P02;2;63,75
+Turkish Gemma 9B T1;P02;3;22,50
+Turkish Gemma 9B T1;P02;4;63,75
+Bilge 9B Talimat;P01;1;71,88
+Bilge 9B Talimat;P01;2;70,00
+Bilge 9B Talimat;P01;3;38,75
+Bilge 9B Talimat;P01;4;56,88
+Bilge 9B Talimat;P02;1;83,75
+Bilge 9B Talimat;P02;2;86,25
+Bilge 9B Talimat;P02;3;48,75
+Bilge 9B Talimat;P02;4;48,75
+Gemma 3 4B IT;P01;1;80,00
+Gemma 3 4B IT;P01;2;73,75
+Gemma 3 4B IT;P01;3;48,75
+Gemma 3 4B IT;P01;4;32,50
+Gemma 3 4B IT;P02;1;53,13
+Gemma 3 4B IT;P02;2;86,25
+Gemma 3 4B IT;P02;3;10,00
+Gemma 3 4B IT;P02;4;61,25
+Kıvılcım Bilge 9B;P01;1;31,25
+Kıvılcım Bilge 9B;P01;2;38,75
+Kıvılcım Bilge 9B;P01;3;32,50
+Kıvılcım Bilge 9B;P01;4;22,50
+Kıvılcım Bilge 9B;P02;1;45,00
+Kıvılcım Bilge 9B;P02;2;60,63
+Kıvılcım Bilge 9B;P02;3;75,63
+Kıvılcım Bilge 9B;P02;4;55,00
+CulTURLU 4B;P01;1;61,25
+CulTURLU 4B;P01;2;53,75
+CulTURLU 4B;P01;3;30,00
+CulTURLU 4B;P01;4;60,63
+CulTURLU 4B;P02;1;70,00
+CulTURLU 4B;P02;2;70,00
+CulTURLU 4B;P02;3;61,25
+CulTURLU 4B;P02;4;77,50
+CulTURLU E2B;P01;1;31,25
+CulTURLU E2B;P01;2;16,25
+CulTURLU E2B;P01;3;11,88
+CulTURLU E2B;P01;4;16,25
+CulTURLU E2B;P02;1;22,50
+CulTURLU E2B;P02;2;10,63
+CulTURLU E2B;P02;3;19,38
+CulTURLU E2B;P02;4;29,38
+CulTURLU 1B;P01;1;36,88
+CulTURLU 1B;P01;2;22,50
+CulTURLU 1B;P01;3;30,00
+CulTURLU 1B;P01;4;31,88
+CulTURLU 1B;P02;1;35,63
+CulTURLU 1B;P02;2;40,63
+CulTURLU 1B;P02;3;36,25
+CulTURLU 1B;P02;4;28,13
+Kumru 2B;P01;1;15,00
+Kumru 2B;P01;2;0,00
+Kumru 2B;P01;3;16,25
+Kumru 2B;P01;4;0,00
+Kumru 2B;P02;1;17,50
+Kumru 2B;P02;2;17,50
+Kumru 2B;P02;3;32,50
+Kumru 2B;P02;4;17,50

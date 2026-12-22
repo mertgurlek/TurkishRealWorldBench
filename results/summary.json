@@ -1,0 +1,22 @@
+{
+  "models": 13,
+  "pairs": 156,
+  "role_turns": 104,
+  "base_messages": 780,
+  "code_deliveries": 208,
+  "replays": 76,
+  "context_exclusions": {
+    "Kumru-K03-multi": {
+      "turn": 2,
+      "requested": 8777,
+      "capacity": 8192,
+      "action": "keep_baseline"
+    }
+  },
+  "T1": {
+    "initially_empty": 35,
+    "visible": 19,
+    "visible_stop": 18,
+    "excluded": 0
+  }
+}

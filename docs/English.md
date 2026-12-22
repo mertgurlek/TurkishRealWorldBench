@@ -4,9 +4,9 @@
 
 ## Part II · Single message vs. four turns
 
-Six models completed 12 tasks in both conditions. We scored final code, architectural decisions across the conversation, and compliance at each turn for two editing roles. Among local models, Turkish Gemma led the single-message condition, Qwen led the four-turn condition and Bilge Talimat led the two four-turn editing tasks. The two studies use different tasks and judges. We report their scores separately.
+All 13 models completed 12 tasks in single-message and four-turn conditions. We scored final code, architectural decisions across the conversation, and compliance at each turn for two editing tasks. Execution metrics are separate from judge scores. Only affected local conversations were retried. The cap and repetition detection changed together.
 
-[Shared models](../results/TR100-comparison.csv) · [72 pairs](../results/TR100-72.csv) · [Methods in Turkish](workflows.md). Run `python scripts/verify_workflows.py` to check the arithmetic.
+[13 models](../results/TR100-comparison.csv) · [156 pairs](../results/TR100-156.csv) · [Code metrics](../results/TR100-code-ranking.csv) · [Methods](workflows.md).
 
 ## Part I · Text and tools
 

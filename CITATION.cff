@@ -4,5 +4,5 @@ title: "TurkishRealWorldBench — TR100"
 type: dataset
 authors:
   - name: "mertgurlek"
-version: "TR100-2.2-R1-U1"
+version: "TR100-2.2-R1-U1-W1"
 repository-code: "https://github.com/mertgurlek/TurkishRealWorldBench"

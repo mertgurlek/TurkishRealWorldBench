@@ -1,8 +1,27 @@
 # TurkishRealWorldBench · TR100
 
-**13 model · 100 Türkçe görev · 30 araç senaryosu · 2.990 sonuç**
+**I · 13 model, 100 Türkçe görev ve 30 araç senaryosu　/　II · 6 model, 12 görev ve 72 karşılaştırma**
 
-[Etkileşimli araştırma](https://mertgurlek.com/tr100) · [Bir sayfalık özet](reports/TR100-Kisa-Ozet.pdf) · [Araştırma raporu](reports/Turkce-Asistanlar-TR100.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [Puan tablosu](results/leaderboard.csv) · [English](docs/English.md)
+[Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [İki bölümün raporu · 25 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
+
+## II · Tek mesaj mı, dört tur mu?
+
+Aynı gereksinimleri tek mesajda ve dört turda verdiğimizde yerel modellerin sırası değişti. Tek mesajda Turkish Gemma, dört turda Qwen öne çıktı. Dört turlu iki editör görevinde Bilge Talimat 63,13 ile yerel modellerin en yüksek ortalamasını aldı.
+
+| Model | Tek mesaj | Dört tur | Fark |
+|---|---:|---:|---:|
+| GPT-6 Luna | 94,27 | 93,75 | −0,52 |
+| Claude Haiku 5.5 | 89,79 | 83,46 | −6,33 |
+| Qwen3.5 9B | 41,72 | 57,64 | +15,92 |
+| Turkish Gemma 9B v0.1 | 44,06 | 37,49 | −6,58 |
+| Bilge 9B Talimat | 10,99 | 23,85 | +12,86 |
+| Kıvılcım Bilge 9B | 12,76 | 17,53 | +4,77 |
+
+Kodda son teslimi, mimaride geçerli kararların tamamını, editör rollerinde her turun talimatlara uyumunu değerlendirdik. İki bölümde görevler, bütçeler ve hakemler farklı. Bu yüzden puanları ayrı sunuyoruz.
+
+[Yöntem ve veriler](docs/workflows.md) · [Ortak altı model](results/TR100-comparison.csv) · [72 eşleşme](results/TR100-72.csv) · [48 rol yanıtı](results/TR100-48.csv)
+
+## I · Metin ve araç kullanımı
 
 Claude ve Codex oturumlarındaki görevleri yerel Türkçe modeller ne kadar iyi yapabiliyor? Bunu ölçmek için 71 oturumdan 100 görev uyarladık. Her görevi hem gündelik bir mesaj hem de yapılandırılmış bir prompt olarak sorduk. Dosya okuma, web araştırması ve işlem doğrulama gibi işler için 30 ayrı araç senaryosu ekledik.
 
@@ -28,7 +47,7 @@ Dosyada C (45 TL) ve A (100 TL) geçerliydi. B (90 TL) iptal edilmişti. Beklene
 
 Turkish Gemma doğru toplam ve kodlar için 50 puan daha aldı. Puanlama anahtarı B’nin neden dışlandığını açıklamaya 20 puan ayırıyordu. Bu açıklama kullanıcı isteğinde açıkça yer almıyordu.
 
-[Üç yanıtı ve araç çağrılarını inceleyin](results/examples.jsonl) · [Raporda 7–9. sayfalar](reports/Turkce-Asistanlar-TR100.pdf#page=7)
+[Üç yanıtı ve araç çağrılarını inceleyin](results/examples.jsonl) · [Raporda 8–10. sayfalar](reports/Turkce-Asistanlar-TR100.pdf#page=8)
 
 ## Promptu yapılandırınca ne değişti?
 
@@ -77,6 +96,7 @@ Python 3.10 veya üstü ile repo kökünde çalıştırın. Ek paket, API anahta
 
 ```bash
 python scripts/verify.py
+python scripts/verify_workflows.py
 ```
 
 Betik 5.980 puanı ve 52 ortalamayı yeniden hesaplar. Hakemlerin kararlarını bağımsız olarak doğrulamaz. Ham oturumlar, tüm model yanıtları, eksiksiz işlem günlükleri ve araç çalıştırma ortamı paylaşılmadığından bu paketle bütün deneyi baştan çalıştırmak mümkün değildir.
@@ -85,7 +105,7 @@ Betik 5.980 puanı ve 52 ortalamayı yeniden hesaplar. Hakemlerin kararlarını 
 
 Görevler tek bir kişinin çalışma alışkanlıklarını yansıtıyor. Aynı oturumdan gelen görevler ilişkili olabilir. Hakemler yapay zekâ modelleri ve puanlar insan denetimiyle doğrulanmadı. Küçük farkları kesin üstünlük olarak yorumlamayın. Bulut karşılaştırması seçilen üç ekonomik modelle sınırlı.
 
-**Sürüm** · TR100 v2.2 / R1 + U1 · Aralık 2026
+**Sürüm** · TR100 v2.2 / R1 + U1 + W1 · Aralık 2026
 
 **Atıf** · mertgurlek (2026). *TurkishRealWorldBench — TR100*. [GitHub](https://github.com/mertgurlek/TurkishRealWorldBench)
 

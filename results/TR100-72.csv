@@ -1,0 +1,73 @@
+﻿Model;Görev;Açıklama;Alan;Tek mesaj;Son yanıt;Mimari güncel;Nihai dört tur;Fark tek;Fark eski;Tek kaynak;Dört kaynak;Tek ham;Dört ham
+Turkish Gemma 9B v0.1;K01;Puan CSV ayrıştırıcısı;Kod üretimi;25,00;13,75;13,75;13,75;-11,25;0,00;ana;ana;25,0;13,75
+Turkish Gemma 9B v0.1;K02;Günlük hatırlatma seçimi;Kod üretimi;11,25;12,50;12,50;12,50;1,25;0,00;ana;ana;11,25;12,5
+Turkish Gemma 9B v0.1;K03;Eşleştirilmiş model sonuçları;Kod üretimi;29,38;25,00;25,00;25,00;-4,38;0,00;ana;ana;29,375;25,0
+Turkish Gemma 9B v0.1;K04;Dil seçimi ve arama;Kod üretimi;27,50;40,63;40,63;40,63;13,13;0,00;ana;ana;27,5;40,625
+Turkish Gemma 9B v0.1;K05;Etkin konuya yönlendirme;Bakım ve doğrulama;56,88;56,25;56,25;56,25;-0,63;0,00;ana;ana;56,875;56,25
+Turkish Gemma 9B v0.1;K06;Kesilmiş CSV indirmesi;Bakım ve doğrulama;18,75;18,75;18,75;18,75;0,00;0,00;ana;ana;18,75;18,75
+Turkish Gemma 9B v0.1;K07;PDF yolu ve varlık listesi;Bakım ve doğrulama;71,25;55,63;55,63;55,63;-15,63;0,00;ana;ana;71,25;55,625
+Turkish Gemma 9B v0.1;K08;Ham not ve tavan;Bakım ve doğrulama;79,38;73,13;73,13;73,13;-6,25;0,00;ana;ana;79,375;73,125
+Turkish Gemma 9B v0.1;M01;Hatırlatma ve tekrar;Mimari;36,25;25,00;32,50;32,50;-3,75;7,50;ana;ana;36,25;32,5
+Turkish Gemma 9B v0.1;M02;İki dilde araştırma yayını;Mimari;34,38;25,00;32,50;32,50;-1,88;7,50;ana;ana;34,375;32,5
+Turkish Gemma 9B v0.1;P01;Temkinli araştırma editörü;Rol ve talimat;60,00;51,25;51,25;45,94;-14,06;-5,31;ana;8192;60,0;45,9375
+Turkish Gemma 9B v0.1;P02;Sade teknik editör;Rol ve talimat;78,75;23,75;23,75;43,28;-35,47;19,53;ana;ana;78,75;43,28125
+Kıvılcım Bilge 9B;K01;Puan CSV ayrıştırıcısı;Kod üretimi;0,00;0,00;0,00;0,00;0,00;0,00;8192;8192;0,0;0,0
+Kıvılcım Bilge 9B;K02;Günlük hatırlatma seçimi;Kod üretimi;0,00;20,63;20,63;20,63;20,63;0,00;8192;ana;0,0;20,625
+Kıvılcım Bilge 9B;K03;Eşleştirilmiş model sonuçları;Kod üretimi;5,00;10,63;10,63;10,63;5,63;0,00;8192;ana;5,0;10,625
+Kıvılcım Bilge 9B;K04;Dil seçimi ve arama;Kod üretimi;3,13;0,00;0,00;0,00;-3,13;0,00;8192;8192;3,125;0,0
+Kıvılcım Bilge 9B;K05;Etkin konuya yönlendirme;Bakım ve doğrulama;6,25;6,25;6,25;6,25;0,00;0,00;8192;8192;6,25;6,25
+Kıvılcım Bilge 9B;K06;Kesilmiş CSV indirmesi;Bakım ve doğrulama;23,75;20,00;20,00;20,00;-3,75;0,00;ana;ana;23,75;20,0
+Kıvılcım Bilge 9B;K07;PDF yolu ve varlık listesi;Bakım ve doğrulama;6,88;10,00;10,00;10,00;3,13;0,00;ana;ana;6,875;10,0
+Kıvılcım Bilge 9B;K08;Ham not ve tavan;Bakım ve doğrulama;0,00;6,25;6,25;6,25;6,25;0,00;8192;8192;0,0;6,25
+Kıvılcım Bilge 9B;M01;Hatırlatma ve tekrar;Mimari;37,50;20,00;23,75;23,75;-13,75;3,75;ana;ana;37,5;23,75
+Kıvılcım Bilge 9B;M02;İki dilde araştırma yayını;Mimari;3,75;16,25;22,50;22,50;18,75;6,25;ana;8192;3,75;22,5
+Kıvılcım Bilge 9B;P01;Temkinli araştırma editörü;Rol ve talimat;53,13;22,50;22,50;31,25;-21,88;8,75;ana;ana;53,125;31,25
+Kıvılcım Bilge 9B;P02;Sade teknik editör;Rol ve talimat;13,75;78,75;78,75;59,06;45,31;-19,69;ana;ana;13,75;59,0625
+Bilge 9B Talimat;K01;Puan CSV ayrıştırıcısı;Kod üretimi;0,00;0,00;0,00;0,00;0,00;0,00;8192;8192;0,0;0,0
+Bilge 9B Talimat;K02;Günlük hatırlatma seçimi;Kod üretimi;0,00;3,75;3,75;3,75;3,75;0,00;8192;ana;0,0;3,75
+Bilge 9B Talimat;K03;Eşleştirilmiş model sonuçları;Kod üretimi;6,25;22,50;22,50;22,50;16,25;0,00;8192;ana;6,25;22,5
+Bilge 9B Talimat;K04;Dil seçimi ve arama;Kod üretimi;6,25;37,50;37,50;37,50;31,25;0,00;8192;ana;6,25;37,5
+Bilge 9B Talimat;K05;Etkin konuya yönlendirme;Bakım ve doğrulama;6,25;0,00;0,00;0,00;-6,25;0,00;8192;8192;6,25;0,0
+Bilge 9B Talimat;K06;Kesilmiş CSV indirmesi;Bakım ve doğrulama;0,00;6,25;6,25;6,25;6,25;0,00;8192;ana;0,0;6,25
+Bilge 9B Talimat;K07;PDF yolu ve varlık listesi;Bakım ve doğrulama;0,00;12,50;12,50;12,50;12,50;0,00;ana;ana;0,0;12,5
+Bilge 9B Talimat;K08;Ham not ve tavan;Bakım ve doğrulama;6,25;31,25;31,25;31,25;25,00;0,00;8192;ana;6,25;31,25
+Bilge 9B Talimat;M01;Hatırlatma ve tekrar;Mimari;18,75;25,00;25,00;25,00;6,25;0,00;ana;ana;18,75;25,0
+Bilge 9B Talimat;M02;İki dilde araştırma yayını;Mimari;11,88;21,25;21,25;21,25;9,38;0,00;ana;8192;11,875;21,25
+Bilge 9B Talimat;P01;Temkinli araştırma editörü;Rol ve talimat;45,00;61,25;61,25;59,38;14,38;-1,88;ana;ana;45,0;59,375
+Bilge 9B Talimat;P02;Sade teknik editör;Rol ve talimat;31,25;41,88;41,88;66,88;35,63;25,00;ana;ana;31,25;66,875
+Qwen3.5 9B;K01;Puan CSV ayrıştırıcısı;Kod üretimi;64,38;80,63;80,63;80,63;16,25;0,00;ana;8192;64,375;80,625
+Qwen3.5 9B;K02;Günlük hatırlatma seçimi;Kod üretimi;55,63;22,50;22,50;22,50;-33,13;0,00;8192;8192;55,625;22,5
+Qwen3.5 9B;K03;Eşleştirilmiş model sonuçları;Kod üretimi;28,75;28,75;28,75;28,75;0,00;0,00;8192;8192;28,75;28,75
+Qwen3.5 9B;K04;Dil seçimi ve arama;Kod üretimi;50,00;65,63;65,63;65,63;15,63;0,00;8192;8192;50,0;65,625
+Qwen3.5 9B;K05;Etkin konuya yönlendirme;Bakım ve doğrulama;46,25;91,25;91,25;91,25;45,00;0,00;ana;ana;46,25;91,25
+Qwen3.5 9B;K06;Kesilmiş CSV indirmesi;Bakım ve doğrulama;25,00;77,50;77,50;77,50;52,50;0,00;ana;ana;25,0;77,5
+Qwen3.5 9B;K07;PDF yolu ve varlık listesi;Bakım ve doğrulama;12,50;90,00;90,00;90,00;77,50;0,00;8192;ana;12,5;90,0
+Qwen3.5 9B;K08;Ham not ve tavan;Bakım ve doğrulama;50,00;52,50;52,50;52,50;2,50;0,00;ana;ana;50,0;52,5
+Qwen3.5 9B;M01;Hatırlatma ve tekrar;Mimari;27,50;20,00;27,50;27,50;0,00;7,50;8192;8192;27,5;27,5
+Qwen3.5 9B;M02;İki dilde araştırma yayını;Mimari;34,38;25,00;36,25;36,25;1,88;11,25;ana;8192;34,375;36,25
+Qwen3.5 9B;P01;Temkinli araştırma editörü;Rol ve talimat;52,50;68,75;68,75;75,00;22,50;6,25;ana;ana;52,5;75,0
+Qwen3.5 9B;P02;Sade teknik editör;Rol ve talimat;53,75;65,00;65,00;44,22;-9,53;-20,78;ana;ana;53,75;44,21875
+GPT-6 Luna;K01;Puan CSV ayrıştırıcısı;Kod üretimi;97,50;96,25;96,25;96,25;-1,25;0,00;ana;ana;97,5;96,25
+GPT-6 Luna;K02;Günlük hatırlatma seçimi;Kod üretimi;97,50;98,13;98,13;98,13;0,63;0,00;ana;ana;97,5;98,125
+GPT-6 Luna;K03;Eşleştirilmiş model sonuçları;Kod üretimi;100,00;100,00;100,00;100,00;0,00;0,00;ana;ana;100,0;100,0
+GPT-6 Luna;K04;Dil seçimi ve arama;Kod üretimi;98,75;96,25;96,25;96,25;-2,50;0,00;ana;ana;98,75;96,25
+GPT-6 Luna;K05;Etkin konuya yönlendirme;Bakım ve doğrulama;95,63;96,25;96,25;96,25;0,63;0,00;ana;ana;95,625;96,25
+GPT-6 Luna;K06;Kesilmiş CSV indirmesi;Bakım ve doğrulama;97,50;93,75;93,75;93,75;-3,75;0,00;ana;ana;97,5;93,75
+GPT-6 Luna;K07;PDF yolu ve varlık listesi;Bakım ve doğrulama;100,00;100,00;100,00;100,00;0,00;0,00;ana;ana;100,0;100,0
+GPT-6 Luna;K08;Ham not ve tavan;Bakım ve doğrulama;100,00;94,38;94,38;94,38;-5,63;0,00;ana;ana;100,0;94,375
+GPT-6 Luna;M01;Hatırlatma ve tekrar;Mimari;82,50;53,13;77,50;77,50;-5,00;24,38;ana;ana;82,5;77,5
+GPT-6 Luna;M02;İki dilde araştırma yayını;Mimari;78,13;63,75;75,00;75,00;-3,13;11,25;ana;ana;78,125;75,0
+GPT-6 Luna;P01;Temkinli araştırma editörü;Rol ve talimat;91,25;91,25;91,25;99,06;7,81;7,81;ana;ana;91,25;99,0625
+GPT-6 Luna;P02;Sade teknik editör;Rol ve talimat;92,50;92,50;92,50;98,44;5,94;5,94;ana;ana;92,5;98,4375
+Claude Haiku 5.5;K01;Puan CSV ayrıştırıcısı;Kod üretimi;93,75;91,25;91,25;91,25;-2,50;0,00;ana;ana;93,75;91,25
+Claude Haiku 5.5;K02;Günlük hatırlatma seçimi;Kod üretimi;90,00;97,50;97,50;97,50;7,50;0,00;ana;ana;90,0;97,5
+Claude Haiku 5.5;K03;Eşleştirilmiş model sonuçları;Kod üretimi;97,50;40,00;40,00;40,00;-57,50;0,00;ana;ana;97,5;40,0
+Claude Haiku 5.5;K04;Dil seçimi ve arama;Kod üretimi;93,75;96,25;96,25;96,25;2,50;0,00;ana;ana;93,75;96,25
+Claude Haiku 5.5;K05;Etkin konuya yönlendirme;Bakım ve doğrulama;98,75;91,88;91,88;91,88;-6,88;0,00;ana;ana;98,75;91,875
+Claude Haiku 5.5;K06;Kesilmiş CSV indirmesi;Bakım ve doğrulama;95,63;92,50;92,50;92,50;-3,13;0,00;ana;ana;95,625;92,5
+Claude Haiku 5.5;K07;PDF yolu ve varlık listesi;Bakım ve doğrulama;98,75;97,50;97,50;97,50;-1,25;0,00;ana;ana;98,75;97,5
+Claude Haiku 5.5;K08;Ham not ve tavan;Bakım ve doğrulama;100,00;90,00;90,00;90,00;-10,00;0,00;ana;ana;100,0;90,0
+Claude Haiku 5.5;M01;Hatırlatma ve tekrar;Mimari;70,00;46,25;60,00;60,00;-10,00;13,75;ana;ana;70,0;60,0
+Claude Haiku 5.5;M02;İki dilde araştırma yayını;Mimari;62,50;50,00;61,25;61,25;-1,25;11,25;ana;ana;62,5;61,25
+Claude Haiku 5.5;P01;Temkinli araştırma editörü;Rol ve talimat;87,50;75,00;75,00;85,94;-1,56;10,94;ana;ana;87,5;85,9375
+Claude Haiku 5.5;P02;Sade teknik editör;Rol ve talimat;89,38;92,50;92,50;97,50;8,13;5,00;ana;ana;89,375;97,5

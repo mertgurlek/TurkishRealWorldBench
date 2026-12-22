@@ -1,5 +1,13 @@
 # TurkishRealWorldBench · TR100
 
+## Part II · Single message vs. four turns
+
+Six models completed 12 tasks in both conditions. We scored final code, architectural decisions across the conversation, and compliance at each turn for two editing roles. Among local models, Turkish Gemma led the single-message condition, Qwen led the four-turn condition and Bilge Talimat led the two four-turn editing tasks. The two studies use different tasks and judges. We report their scores separately.
+
+[Shared models](../results/TR100-comparison.csv) · [72 pairs](../results/TR100-72.csv) · [Methods in Turkish](workflows.md). Run `python scripts/verify_workflows.py` to check the arithmetic.
+
+## Part I · Text and tools
+
 [Turkish overview](../README.md) · [Leaderboard](../results/leaderboard.csv) · [Full report in Turkish](../reports/Turkce-Asistanlar-TR100.pdf)
 
 In TR100, we compare 10 local models and three low-cost cloud models on Turkish tasks adapted from 71 personal Claude and Codex sessions. The 100 text tasks use two independent prompt forms each. Another 30 scenarios test tool use through a shared JSON interface.

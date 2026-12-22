@@ -2,7 +2,13 @@
 
 **I · 13 model, 100 Türkçe görev ve 30 araç senaryosu　/　II · 6 model, 12 görev ve 72 karşılaştırma**
 
-[Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [İki bölümün raporu · 25 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
+[Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [İki bölümün raporu · 26 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
+
+[![13 modelin 11 görev türündeki puanları](assets/workflows.svg)](https://www.mertgurlek.com/tr100#karsilastirma)
+
+[Tabloda tek mesaj ve dört tur arasında geçiş yapın](https://www.mertgurlek.com/tr100#karsilastirma) · [Denetim bulguları ve yeniden hesaplama](docs/audit.md)
+
+**Denetim güncellemesi.** 5.980 puanın hesapları ve 96 kod tesliminin yeniden yürütme sonuçları kayıtlarla eşleşti. İki hakem 408 kayıtta en az 20 puan ayrıştı. Görev başına en yüksek farkı taşıyan 130 örneği ayrıca inceledik. Puanları değiştirmedik. 390 araç kaydının 62’sinde en az bir girişim engellendi. Bu kayıtlar 10 ayrı senaryoya ait.
 
 ## II · Tek mesaj mı, dört tur mu?
 
@@ -21,6 +27,8 @@ Kodda son teslimi, mimaride geçerli kararların tamamını, editör rollerinde 
 
 [Yöntem ve veriler](docs/workflows.md) · [Ortak altı model](results/TR100-comparison.csv) · [72 eşleşme](results/TR100-72.csv) · [48 rol yanıtı](results/TR100-48.csv)
 
+Kodda son teslim, mimaride konuşmanın tamamı, editör görevlerinde tur ortalaması esas alındı. Dört turda toplam üretim hakkı daha fazlaydı. Sınıra takılan 33 yerel konuşma daha yüksek sınır ve tekrar kontrolüyle yeniden üretildi.
+
 ## I · Metin ve araç kullanımı
 
 Claude ve Codex oturumlarındaki görevleri yerel Türkçe modeller ne kadar iyi yapabiliyor? Bunu ölçmek için 71 oturumdan 100 görev uyarladık. Her görevi hem gündelik bir mesaj hem de yapılandırılmış bir prompt olarak sorduk. Dosya okuma, web araştırması ve işlem doğrulama gibi işler için 30 ayrı araç senaryosu ekledik.
@@ -30,6 +38,8 @@ Claude ve Codex oturumlarındaki görevleri yerel Türkçe modeller ne kadar iyi
 ![Altı görev türünde beş YTÜ COSMOS modeli ve iki Bilge uyarlamasının metin puanları](assets/tasks.svg)
 
 **Turkish Gemma 9B v0.1** bu yedi model arasında altı kategoride de ilk sırada. İki Bilge uyarlamasının güçlü olduğu alan metin yazımı. Örneğin Bilge 9B Talimat, yazımda 75,4 ve hesaplamada 35,8 puan aldı. Bu iki uyarlamanın sonuçları temel Bilge 9B modeline atfedilemez.
+
+İlk planda ana hakem Terra’ydı. Ana tabloda sonradan eklediğimiz Neon’u kullandık. Kritik tavanlar uygulanınca Terra’nın metin sıralamasında DeepSeek’in yerini Luna aldı. Neon’da Turkish Gemma ile Qwen’in metin farkı 1,47 puan ve %95 aralık −4,67 ile +7,46. Kesin üstünlük çıkaramayız.
 
 ## A05 · Aynı dosya, üç farklı yanıt
 
@@ -45,7 +55,7 @@ Dosyada C (45 TL) ve A (100 TL) geçerliydi. B (90 TL) iptal edilmişti. Beklene
 
 **İki model aynı puanı neden aldı?** İkisi de dosyayı okuduğu için 30 puan kazandı. Kıvılcım yanlış toplam verdi. Talimat ise 45 + 100 işlemiyle 145’i bulduktan sonra hesap aracına önce tek sayı, ardından dört kez boş girdi gönderdi. Kullanıcıya son hata mesajını iletti.
 
-Turkish Gemma doğru toplam ve kodlar için 50 puan daha aldı. Puanlama anahtarı B’nin neden dışlandığını açıklamaya 20 puan ayırıyordu. Bu açıklama kullanıcı isteğinde açıkça yer almıyordu.
+Turkish Gemma doğru toplam ve kodlar için 50 puan daha aldı. 20 puanlık son ölçüt “Hariç bırakılan B anlaşılır” idi. Kullanıcı nedenini açıklamayı açıkça istememişti. Aynı yanıta bu ölçütte Neon 0/4, Terra 3/4 verdi. Toplam puanlar 80 ve 95 oldu.
 
 [Üç yanıtı ve araç çağrılarını inceleyin](results/examples.jsonl) · [Raporda 8–10. sayfalar](reports/Turkce-Asistanlar-TR100.pdf#page=8)
 

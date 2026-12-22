@@ -17,7 +17,7 @@ Altı modele dörder kod üretimi ve bakım görevi, iki mimari ve iki editör g
 | Bilge 9B Talimat | 10,99 | 23,85 | +12,86 |
 | Kıvılcım Bilge 9B | 12,76 | 17,53 | +4,77 |
 
-Dört turda Qwen kod bakımında 44,38 puan kazandı. Yerel modeller içinde Turkish Gemma mimaride 32,50, Bilge Talimat ise editör rollerinde 63,13 puanla öne çıktı. İki editör görevi genel kişilik testi olarak yorumlanamaz.
+Dört turda Qwen kod bakımında 44,38 puan kazandı. İki mimari görevde Turkish Gemma (32,50) ve Qwen (31,88) başa baştı. Bilge Talimat iki editör görevinin ortalamasında 63,13 ile en yüksek yerel puanı aldı. İki editör görevi genel kişilik testi olarak yorumlanamaz.
 
 ## Aynı yanıtları iki yöntemle inceledik
 
@@ -30,6 +30,8 @@ Hakem istemcisi kullanım kayıtlarında Claude Sonnet 5.6 kimliğini kontrol et
 ## Bütçe ve kapsam
 
 İlk 360 yanıttan sonra 2.048 tokena ulaşan 33 yerel konuşmayı baştan, 8.192 üst sınırı ve otomatik tekrar durdurmayla yeniden çalıştırdık. Bu 78 mesaj ilk karşılıklarının yerine geçti. 26 mesaj tekrarda durdu, sekizi yine sınıra ulaştı. İki koşul aynı toplam üretim bütçesine sahip değil. Bulut istemcilerinde 2.048 sınırını yalnızca talimatla ilettik. Dört tur farkı, ek bütçe ve konuşma biçiminin birlikte etkisini içeriyor.
+
+[Denetim ve son tur duyarlılık tablosu](audit.md)
 
 ## Dosyalar ve doğrulama
 

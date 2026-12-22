@@ -1,5 +1,7 @@
 # TurkishRealWorldBench · TR100
 
+[All 13 models by task](../assets/workflows.svg) · [Audit and sensitivity checks in Turkish](audit.md). The audit reproduced score arithmetic and execution outcomes. Judge disagreements remain. Of 390 tool records, 62 contained blocked actions across 10 scenarios.
+
 ## Part II · Single message vs. four turns
 
 Six models completed 12 tasks in both conditions. We scored final code, architectural decisions across the conversation, and compliance at each turn for two editing roles. Among local models, Turkish Gemma led the single-message condition, Qwen led the four-turn condition and Bilge Talimat led the two four-turn editing tasks. The two studies use different tasks and judges. We report their scores separately.

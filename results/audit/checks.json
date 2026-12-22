@@ -1,0 +1,797 @@
+[
+  {
+    "tag": "TRGemma-K01-single",
+    "status": "tested",
+    "passed": 1,
+    "total": 12,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "tag": "TRGemma-K01-multi",
+    "status": "tested",
+    "passed": 0,
+    "total": 12,
+    "failed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "tag": "TRGemma-K02-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "TRGemma-K02-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "TRGemma-K03-single",
+    "status": "tested",
+    "passed": 2,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  {
+    "tag": "TRGemma-K03-multi",
+    "status": "tested",
+    "passed": 2,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  {
+    "tag": "TRGemma-K04-single",
+    "status": "tested",
+    "passed": 2,
+    "total": 9,
+    "failed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "tag": "TRGemma-K04-multi",
+    "status": "tested",
+    "passed": 6,
+    "total": 9,
+    "failed": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "tag": "TRGemma-K05-single",
+    "status": "tested",
+    "passed": 8,
+    "total": 10,
+    "failed": [
+      2,
+      10
+    ]
+  },
+  {
+    "tag": "TRGemma-K05-multi",
+    "status": "tested",
+    "passed": 8,
+    "total": 10,
+    "failed": [
+      9,
+      10
+    ]
+  },
+  {
+    "tag": "TRGemma-K06-single",
+    "status": "tested",
+    "passed": 1,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tag": "TRGemma-K06-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "TRGemma-K07-single",
+    "status": "tested",
+    "passed": 7,
+    "total": 7,
+    "failed": []
+  },
+  {
+    "tag": "TRGemma-K07-multi",
+    "status": "tested",
+    "passed": 6,
+    "total": 7,
+    "failed": [
+      3
+    ]
+  },
+  {
+    "tag": "TRGemma-K08-single",
+    "status": "tested",
+    "passed": 13,
+    "total": 13,
+    "failed": []
+  },
+  {
+    "tag": "TRGemma-K08-multi",
+    "status": "tested",
+    "passed": 13,
+    "total": 13,
+    "failed": []
+  },
+  {
+    "tag": "Bilge-K01-single",
+    "status": "tested",
+    "passed": 0,
+    "total": 12,
+    "failed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "tag": "Bilge-K01-multi",
+    "status": "tested",
+    "passed": 0,
+    "total": 12,
+    "failed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "tag": "Bilge-K02-single",
+    "status": "missing_function"
+  },
+  {
+    "tag": "Bilge-K02-multi",
+    "status": "tested",
+    "passed": 4,
+    "total": 9,
+    "failed": [
+      2,
+      5,
+      6,
+      8,
+      9
+    ]
+  },
+  {
+    "tag": "Bilge-K03-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K03-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K04-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K04-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K05-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K05-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K06-single",
+    "status": "tested",
+    "passed": 1,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tag": "Bilge-K06-multi",
+    "status": "tested",
+    "passed": 1,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tag": "Bilge-K07-single",
+    "status": "missing_function"
+  },
+  {
+    "tag": "Bilge-K07-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K08-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Bilge-K08-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K01-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K01-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K02-single",
+    "status": "missing_function"
+  },
+  {
+    "tag": "Talimat-K02-multi",
+    "status": "missing_function"
+  },
+  {
+    "tag": "Talimat-K03-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K03-multi",
+    "status": "tested",
+    "passed": 1,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tag": "Talimat-K04-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K04-multi",
+    "status": "tested",
+    "passed": 6,
+    "total": 9,
+    "failed": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "tag": "Talimat-K05-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K05-multi",
+    "status": "missing_function"
+  },
+  {
+    "tag": "Talimat-K06-single",
+    "status": "missing_function"
+  },
+  {
+    "tag": "Talimat-K06-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K07-single",
+    "status": "missing_function"
+  },
+  {
+    "tag": "Talimat-K07-multi",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K08-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Talimat-K08-multi",
+    "status": "tested",
+    "passed": 6,
+    "total": 13,
+    "failed": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tag": "Qwen-K01-single",
+    "status": "tested",
+    "passed": 11,
+    "total": 12,
+    "failed": [
+      5
+    ]
+  },
+  {
+    "tag": "Qwen-K01-multi",
+    "status": "tested",
+    "passed": 12,
+    "total": 12,
+    "failed": []
+  },
+  {
+    "tag": "Qwen-K02-single",
+    "status": "tested",
+    "passed": 7,
+    "total": 9,
+    "failed": [
+      5,
+      7
+    ]
+  },
+  {
+    "tag": "Qwen-K02-multi",
+    "status": "tested",
+    "passed": 3,
+    "total": 9,
+    "failed": [
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "tag": "Qwen-K03-single",
+    "status": "tested",
+    "passed": 2,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  {
+    "tag": "Qwen-K03-multi",
+    "status": "tested",
+    "passed": 3,
+    "total": 8,
+    "failed": [
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  {
+    "tag": "Qwen-K04-single",
+    "status": "tested",
+    "passed": 7,
+    "total": 9,
+    "failed": [
+      2,
+      4
+    ]
+  },
+  {
+    "tag": "Qwen-K04-multi",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Qwen-K05-single",
+    "status": "tested",
+    "passed": 9,
+    "total": 10,
+    "failed": [
+      2
+    ]
+  },
+  {
+    "tag": "Qwen-K05-multi",
+    "status": "tested",
+    "passed": 10,
+    "total": 10,
+    "failed": []
+  },
+  {
+    "tag": "Qwen-K06-single",
+    "status": "tested",
+    "passed": 2,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "tag": "Qwen-K06-multi",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Qwen-K07-single",
+    "status": "load_error",
+    "exit": 1
+  },
+  {
+    "tag": "Qwen-K07-multi",
+    "status": "tested",
+    "passed": 7,
+    "total": 7,
+    "failed": []
+  },
+  {
+    "tag": "Qwen-K08-single",
+    "status": "tested",
+    "passed": 10,
+    "total": 13,
+    "failed": [
+      2,
+      3,
+      5
+    ]
+  },
+  {
+    "tag": "Qwen-K08-multi",
+    "status": "tested",
+    "passed": 11,
+    "total": 13,
+    "failed": [
+      2,
+      12
+    ]
+  },
+  {
+    "tag": "Luna-K01-single",
+    "status": "tested",
+    "passed": 12,
+    "total": 12,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K01-multi",
+    "status": "tested",
+    "passed": 12,
+    "total": 12,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K02-single",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K02-multi",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K03-single",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K03-multi",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K04-single",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K04-multi",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K05-single",
+    "status": "tested",
+    "passed": 10,
+    "total": 10,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K05-multi",
+    "status": "tested",
+    "passed": 10,
+    "total": 10,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K06-single",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K06-multi",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K07-single",
+    "status": "tested",
+    "passed": 7,
+    "total": 7,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K07-multi",
+    "status": "tested",
+    "passed": 7,
+    "total": 7,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K08-single",
+    "status": "tested",
+    "passed": 13,
+    "total": 13,
+    "failed": []
+  },
+  {
+    "tag": "Luna-K08-multi",
+    "status": "tested",
+    "passed": 13,
+    "total": 13,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K01-single",
+    "status": "tested",
+    "passed": 12,
+    "total": 12,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K01-multi",
+    "status": "tested",
+    "passed": 12,
+    "total": 12,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K02-single",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K02-multi",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K03-single",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K03-multi",
+    "status": "tested",
+    "passed": 2,
+    "total": 8,
+    "failed": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  {
+    "tag": "Haiku-K04-single",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K04-multi",
+    "status": "tested",
+    "passed": 9,
+    "total": 9,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K05-single",
+    "status": "tested",
+    "passed": 10,
+    "total": 10,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K05-multi",
+    "status": "tested",
+    "passed": 10,
+    "total": 10,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K06-single",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K06-multi",
+    "status": "tested",
+    "passed": 8,
+    "total": 8,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K07-single",
+    "status": "tested",
+    "passed": 7,
+    "total": 7,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K07-multi",
+    "status": "tested",
+    "passed": 7,
+    "total": 7,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K08-single",
+    "status": "tested",
+    "passed": 13,
+    "total": 13,
+    "failed": []
+  },
+  {
+    "tag": "Haiku-K08-multi",
+    "status": "tested",
+    "passed": 13,
+    "total": 13,
+    "failed": []
+  }
+]

@@ -6,7 +6,7 @@
 <rect x="197" y="137" width="487" height="33" fill="#00695d"/>
 <text x="442" y="159" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">I    /    METİN VE ARAÇLAR    ·    GEMINI 4 NEON</text>
 <rect x="693" y="137" width="277" height="33" fill="#13373b"/>
-<text x="833" y="159" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">II    /    DÖRT TUR    ·    SONNET 5.6</text>
+<text x="833" y="159" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">II   /   ÇOK TURLU DİYALOG (4 TUR)</text>
 <text x="27" y="218" fill="#13373b" font-size="13" font-weight="700" text-anchor="start">Model</text>
 <text x="230" y="191" fill="#13373b" font-size="12" font-weight="700" text-anchor="middle">Metin</text>
 <text x="230" y="207" fill="#13373b" font-size="12" font-weight="700" text-anchor="middle">yazma</text>
@@ -341,7 +341,7 @@
 <rect x="903" y="639" width="67" height="29" fill="#ebefed"/>
 <text x="936" y="659" fill="#13373b" font-size="14" font-weight="700" text-anchor="middle">—</text>
 <text x="27" y="711" fill="#00695d" font-size="16" font-weight="700" text-anchor="start">Nasıl okunmalı?</text>
-<text x="27" y="738" fill="#13373b" font-size="14" font-weight="400" text-anchor="start">Parantezler görev sayısını gösterir. İkinci bölümde kodun son hâlini, mimarinin tamamını ve her editör turunu değerlendirdik.</text>
+<text x="27" y="738" fill="#13373b" font-size="14" font-weight="400" text-anchor="start">Parantezler görev sayısını gösterir. İkinci bölümde Sonnet 5.6 ile kodun son hâlini, mimarinin tamamını ve her editör turunu değerlendirdik.</text>
 <text x="27" y="761" fill="#13373b" font-size="14" font-weight="400" text-anchor="start">Görevler ve hakemler farklı olduğu için sütunları birleştirmedik. İki mimari ve iki editör görevi genelleme yapmak için sınırlıdır.</text>
-<text x="27" y="796" fill="#00695d" font-size="13" font-weight="700" text-anchor="start">TR100    /    Aralık 2026     ·     Çevrimiçi tabloda tek mesaj ve dört tur arasında geçiş yapabilirsiniz.</text>
+<text x="27" y="796" fill="#00695d" font-size="13" font-weight="700" text-anchor="start">TR100    /    Aralık 2026     ·     Tek Mesaj ve Çok Turlu Diyalog (4 Tur) sonuçlarını sitede karşılaştırabilirsiniz.</text>
 </svg>

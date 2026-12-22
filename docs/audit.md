@@ -26,7 +26,7 @@ Rol puanlarında tek mesaj yanıtları ayrı ayrı, rol görevlerindeki ilk iki 
 
 **Duyarlılık kontrolü.** Son sütunda yalnızca iki rol görevinde yeni dördüncü tur puanını kullanarak 12 görevlik ortalamayı yeniden hesapladık. Genel sıralama ve tek mesaja göre farkların yönü korunuyor. Dört tur daha yüksek toplam üretim hakkı sağladı. 33 yerel konuşmada hem token tavanı hem tekrar kontrolü değişti.
 
-| Model | Tek mesaj | Nihai dört tur | Rol için yalnız yeni son tur |
+| Model | Tek Mesaj | Çok Turlu Diyalog (4 Tur) | Rol için yalnız yeni son tur |
 |---|---:|---:|---:|
 | GPT-6 Luna | 94,27 | 93,75 | 93,70 |
 | Claude Haiku 5.5 | 89,79 | 83,46 | 82,97 |

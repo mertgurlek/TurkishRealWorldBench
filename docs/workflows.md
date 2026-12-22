@@ -1,4 +1,6 @@
-# Bölüm II · Tek mesaj ve dört tur
+# Bölüm II · Çok Turlu Diyalog ve Bağlam Koruma Performansı
+
+Tek Mesaj koşulunda tüm gereksinimleri birlikte verdik. Çok Turlu Diyalog (4 Tur) koşulunda aynı gereksinimleri tek konuşmada adım adım ilettik. Her tur bir kullanıcı mesajı ve modelin yanıtından oluştu.
 
 [İki bölümün tam raporu](../reports/Turkce-Asistanlar-TR100.pdf#page=20) · [Etkileşimli sonuçlar](https://www.mertgurlek.com/tr100#dort-tur)
 
@@ -8,7 +10,7 @@ Altı modele dörder kod üretimi ve bakım görevi, iki mimari ve iki editör g
 
 ## Sonuçlar
 
-| Model | Tek mesaj | Dört tur | Fark |
+| Model | Tek Mesaj | Çok Turlu Diyalog (4 Tur) | Fark |
 |---|---:|---:|---:|
 | GPT-6 Luna | 94,27 | 93,75 | −0,52 |
 | Claude Haiku 5.5 | 89,79 | 83,46 | −6,33 |

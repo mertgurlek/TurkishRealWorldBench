@@ -6,15 +6,17 @@
 
 [![13 modelin 11 görev türündeki puanları](assets/workflows.svg)](https://www.mertgurlek.com/tr100#karsilastirma)
 
-[Tabloda tek mesaj ve dört tur arasında geçiş yapın](https://www.mertgurlek.com/tr100#karsilastirma) · [Denetim bulguları ve yeniden hesaplama](docs/audit.md)
+[Tek Mesaj ile Çok Turlu Diyalog (4 Tur) sonuçlarını karşılaştırın](https://www.mertgurlek.com/tr100#karsilastirma) · [Denetim bulguları ve yeniden hesaplama](docs/audit.md)
 
 **Denetim güncellemesi.** 5.980 puanın hesapları ve 96 kod tesliminin yeniden yürütme sonuçları kayıtlarla eşleşti. İki hakem 408 kayıtta en az 20 puan ayrıştı. Görev başına en yüksek farkı taşıyan 130 örneği ayrıca inceledik. Puanları değiştirmedik. 390 araç kaydının 62’sinde en az bir girişim engellendi. Bu kayıtlar 10 ayrı senaryoya ait.
 
-## II · Tek mesaj mı, dört tur mu?
+## II · Çok Turlu Diyalog ve Bağlam Koruma Performansı
+
+Tek Mesaj koşulunda tüm gereksinimleri birlikte verdik. Çok Turlu Diyalog (4 Tur) koşulunda aynı gereksinimleri tek konuşmada adım adım ilettik. Her tur bir kullanıcı mesajı ve modelin yanıtından oluştu.
 
 Aynı gereksinimleri tek mesajda ve dört turda verdiğimizde yerel modellerin sırası değişti. Tek mesajda Turkish Gemma, dört turda Qwen öne çıktı. Dört turlu iki editör görevinde Bilge Talimat 63,13 ile yerel modellerin en yüksek ortalamasını aldı.
 
-| Model | Tek mesaj | Dört tur | Fark |
+| Model | Tek Mesaj | Çok Turlu Diyalog (4 Tur) | Fark |
 |---|---:|---:|---:|
 | GPT-6 Luna | 94,27 | 93,75 | −0,52 |
 | Claude Haiku 5.5 | 89,79 | 83,46 | −6,33 |

@@ -1,0 +1,13 @@
+{"id": "DeepSeek", "name": "DeepSeek V4.1 Flash 1214", "weights_sha256": null, "openrouter_part_I": "deepseek/deepseek-v4.1-flash-1214"}
+{"id": "Luna", "name": "GPT-6 Luna", "weights_sha256": null, "openrouter_part_I": "openai/gpt-6-luna"}
+{"id": "Haiku", "name": "Claude Haiku 5.5", "weights_sha256": null, "openrouter_part_I": "anthropic/claude-haiku-5.5"}
+{"id": "TRGemma", "name": "Turkish Gemma 9B v0.1", "weights_sha256": "6773dfcfc619d49f4a4a72f4656a5b2f112248d09c63a1b7b310d69315cdefef", "openrouter_part_I": null}
+{"id": "Qwen", "name": "Qwen3.5 9B", "weights_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8", "openrouter_part_I": null}
+{"id": "T1", "name": "Turkish Gemma 9B T1", "weights_sha256": "e49387c2d8ab1d1a4d65f3e720e8fef190a87e6049b424369779847ee2832c43", "openrouter_part_I": null}
+{"id": "Talimat", "name": "Bilge 9B Talimat", "weights_sha256": "ffc6bb44f8049a704c7ea19a6e4734e452313a7795371448d2fb1d6327017681", "openrouter_part_I": null}
+{"id": "Gemma4B", "name": "Gemma 3 4B IT", "weights_sha256": "04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19", "openrouter_part_I": null}
+{"id": "Bilge", "name": "Kıvılcım Bilge 9B", "weights_sha256": "e2877054e09ea1341608151c9179c649e2834d5f203413e9af25a21a10467f20", "openrouter_part_I": null}
+{"id": "Cult4", "name": "CulTURLU 4B", "weights_sha256": "0a16b91346679e2ae2ed8845ff4a04bdee130d54579a4238ed9d26f282a75661", "openrouter_part_I": null}
+{"id": "CultE2", "name": "CulTURLU E2B", "weights_sha256": "302e1f258eac563efe24e5e96cdc2891caf80d9ab186ad43e54fd5e2b9994f88", "openrouter_part_I": null}
+{"id": "Cult1", "name": "CulTURLU 1B", "weights_sha256": "1e90bdd30e2de95ed085da6febcd6bbb3649e1f2a0a2eee704949bdcfa20cb50", "openrouter_part_I": null}
+{"id": "Kumru", "name": "Kumru 2B", "weights_sha256": "ddd7e27e50d99be3bfdfcc148c44b0698bb52d4c57cbd3643bc3a0aac9c54cc3", "openrouter_part_I": null}

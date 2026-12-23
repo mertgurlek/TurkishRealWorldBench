@@ -1,8 +1,12 @@
 # TurkishRealWorldBench · TR100
 
+[v2.3.1](https://github.com/mertgurlek/TurkishRealWorldBench/releases/tag/v2.3.1) · [Veri kartı](DATASET_CARD.md) · [Lisans](LICENSE) · [Atıf](CITATION.cff) · [Çalıştırma](harness/README.md) · [Doğrulama](.github/workflows/verify.yml)
+
+Özgün veri, rapor ve görseller **CC BY 4.0**, yazılım **MIT**. Üçüncü taraf içeriklerinin kapsamı için lisansı okuyun. Bu sürümde yeni model çağrısı veya yeniden puanlama yapılmadı.
+
 **I · 13 model, 100 Türkçe görev ve 30 araç senaryosu　/　II · 13 model, 12 görev ve 156 karşılaştırma**
 
-[Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [İki bölümün raporu · 26 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
+[Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [İki bölümün raporu · 28 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
 
 [![13 modelin 11 görev türündeki puanları](assets/workflows.svg)](https://www.mertgurlek.com/tr100#karsilastirma)
 
@@ -110,6 +114,10 @@ Tablo Gemini 4 Neon puanlarına göre metin ortalamasıyla sıralandı. Araç ba
 
 | Dosya | İçerik |
 |---|---|
+| [Yanıtlar ve araç adımları](results/answers.jsonl) | 2.990 kayıt |
+| [Diyalog yanıtları](results/turns.jsonl) | 780 ilk koşu ve 193 tekrar mesajı |
+| [Model kimlikleri](data/models.jsonl) | 10 yerel ağırlık özeti ve 3 bulut rotası |
+| [Kod kontrolleri](harness/checks.py) | 8 görev için 76 kontrol |
 | [Metin görevleri](data/text.jsonl) | 100 bağlam, 200 istem biçimi |
 | [Araç senaryoları](data/tools.jsonl) | 30 istem ve izin verilen araç adları |
 | [Puanlama anahtarları](data/rubrics.jsonl) | 130 görev için ağırlıklar ve kritik hata koşulları |
@@ -117,15 +125,23 @@ Tablo Gemini 4 Neon puanlarına göre metin ortalamasıyla sıralandı. Araç ba
 | [Örnek yanıtlar](results/examples.jsonl) | A05 için üç yanıt ve araç çağrıları |
 | [Sıralama](results/leaderboard.csv) | Her iki hakem için metin ve araç ortalamaları |
 
-Python 3.10 veya üstü ile repo kökünde çalıştırın. Ek paket, API anahtarı veya model çağrısı gerekmez.
+Python 3.10 veya üstü ve Node.js 22 ile repo kökünde çalıştırın. Ek paket, API anahtarı veya model çağrısı gerekmez.
 
 ```bash
 python scripts/verify.py
 python scripts/verify_workflows.py
 python scripts/verify_code_metrics.py
+python scripts/verify_checks.py
+python scripts/verify_release.py
+# Node.js 22
+node scripts/verify_bootstrap.cjs
 ```
 
-Betik 5.980 puanı ve 52 ortalamayı yeniden hesaplar. Hakemlerin kararlarını bağımsız olarak doğrulamaz. Ham oturumlar, tüm model yanıtları, eksiksiz işlem günlükleri ve araç çalıştırma ortamı paylaşılmadığından bu paketle bütün deneyi baştan çalıştırmak mümkün değildir.
+Betikler yayımlanan hesapları denetler. İnsan değerlendirmesi yerine geçmez. Görünen yanıtlar ve araç çağrıları paylaşılır. Yedi kayıtta maskeleme yapıldı. Ham sohbetler ve sağlayıcı günlükleri saklıdır. [Veri sözlüğü](docs/data.md)
+
+## Bir oturum bir oy alsaydı?
+
+Ana sonuçlarda her metin görevi eşit ağırlıktadır. 50 Claude ve 21 Codex oturumunun her birini eşit ağırlıklandırdığımızda Luna 94,90, DeepSeek 94,89 puan alıyor. Yuvarlama öncesi fark yalnızca 0,018 puan. Turkish Gemma v0.1 yerel modeller arasında ilk sırada kalıyor. Bu hesap kaynakların göreli ağırlığını da değiştiriyor. [13 modelin karşılaştırması](results/session-means.csv)
 
 [Dosya doğrulama özetleri](SHA256SUMS) · İlk altı modelin arşivi [72 görev çifti](results/TR100-72.csv) ve [48 rol yanıtı](results/TR100-48.csv) içeriyor. Bu kayıtlar 13 modellik sonuçlara dahildir.
 
@@ -133,7 +149,7 @@ Betik 5.980 puanı ve 52 ortalamayı yeniden hesaplar. Hakemlerin kararlarını 
 
 Görevler tek bir kişinin çalışma alışkanlıklarını yansıtıyor. Aynı oturumdan gelen görevler ilişkili olabilir. Hakemler yapay zekâ modelleri ve puanlar insan denetimiyle doğrulanmadı. Küçük farkları kesin üstünlük olarak yorumlamayın. Bulut karşılaştırması seçilen üç ekonomik modelle sınırlı.
 
-**Sürüm** · TR100 v2.3 / R1 + U1 + W2 · Aralık 2026
+**Sürüm** · TR100 v2.3.1 / R1 + U1 + W2 · Aralık 2026
 
 **Atıf** · mertgurlek (2026). *TurkishRealWorldBench — TR100*. [GitHub](https://github.com/mertgurlek/TurkishRealWorldBench)
 

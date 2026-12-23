@@ -1,0 +1,28 @@
+import csv, io, copy, decimal, json, math
+env={'__name__':'candidate'}
+exec(SOURCE_CODE,env)
+fn=env[FUNCTION_NAME]
+def run(args,expected):
+    if fn.__name__=='final' and args[0] in ('NaN!','Inf!'):
+        args[0]=float(args[0][:-1])
+    original=copy.deepcopy(args)
+    try:
+        result=fn(*args)
+    except ValueError as exc:
+        return expected=='ValueError' or (expected=='line3' and '3' in str(exc))
+    except BaseException:
+        return False
+    if fn.__name__=='due' and args!=original:return False
+    if expected in ('ValueError','line3'):return False
+    if expected=='csv':
+        rows=[[x if x is not None else '' for x in row] for row in args[0]]
+        return isinstance(result,str) and (result.endswith('\r\n') if rows else result=='') and list(csv.reader(io.StringIO(result,newline='')))==rows
+    if fn.__name__=='summarize':
+        return isinstance(result,dict) and result.keys()==expected.keys() and all(isinstance(result[k][0],decimal.Decimal) and result[k][0]==decimal.Decimal(str(v[0])) and result[k][1]==v[1] for k,v in expected.items())
+    if isinstance(result,bool):return False
+    return result==expected
+results=[]
+for args,expected in TESTS_JSON:
+    try: results.append(bool(run(args,expected)))
+    except BaseException:results.append(False)
+print('\nMARKER'+json.dumps(results))

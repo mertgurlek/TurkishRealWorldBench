@@ -1,0 +1,10 @@
+{
+const verdicts=TESTS_JSON.map(([args,expected])=>{
+ const original=JSON.stringify(args);
+ try {
+   const result=FUNCTION_NAME(...args);
+   return JSON.stringify(args)===original && expected!=='RangeError' && JSON.stringify(result)===JSON.stringify(expected);
+ } catch(error) {return expected==='RangeError' && error instanceof RangeError}
+});
+console.log('\nMARKER'+JSON.stringify(verdicts))
+}

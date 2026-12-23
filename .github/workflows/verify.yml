@@ -1,0 +1,27 @@
+name: TR100 offline verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify published data without inference
+        run: |
+          python scripts/verify.py
+          python scripts/verify_checks.py
+          python scripts/verify_workflows.py
+          python scripts/verify_code_metrics.py
+          python scripts/verify_release.py
+          node --check harness/tools.mjs
+          node scripts/verify_bootstrap.cjs

@@ -31,4 +31,11 @@ In A05, two valid sales (45 and 100 TL) and a cancelled sale (90 TL) yielded 145
 - [Scores](../results/scores.jsonl) contain ordered criterion grades from Gemini 4 Neon and GPT-6.1 Terra. Model identities were hidden. Identical inputs within the same task instance shared grades. There are 2,898 distinct judge inputs across 2,990 rows.
 - Run `python scripts/verify.py` with Python 3.10+ from the repository root to recompute published scores and means offline. The main table uses Neon. Each track is reported separately.
 
-The release supports auditing score arithmetic. It includes [three A05 sales responses and their tool calls](../results/examples.jsonl), with private sessions and the complete output archive excluded. The judges were not validated against human labels. Tasks reflect one person's work and may be correlated. Small differences should be interpreted cautiously.
+The release supports auditing score arithmetic. It includes [three A05 sales responses and their tool calls](../results/examples.jsonl), with private sessions and private provider logs excluded. The judges were not validated against human labels. Tasks reflect one person's work and may be correlated. Small differences should be interpreted cautiously.
+
+
+## v2.3.1 · Reuse
+
+[Dataset card](../DATASET_CARD.md) · [License](../LICENSE) · [Run guide](../harness/README.md) · [Visible answers](../results/answers.jsonl) · [Workflow turns](../results/turns.jsonl)
+
+No new model calls or rescoring. Seven public records omit an example address, identifier or external excerpt. Equal weighting of the 71 source sessions changes the cloud leader by only 0.018 points. This sensitivity check also changes the balance between Claude and Codex. The original equal-task scores remain primary.

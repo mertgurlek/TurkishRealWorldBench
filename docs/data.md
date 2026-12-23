@@ -1,6 +1,20 @@
 # Veri sözlüğü
 
-JSONL dosyaları UTF-8 kodludur. Her satır bir JSON nesnesidir. CSV dosyasında virgül sütunları, nokta ondalık basamakları ayırır.
+JSONL dosyaları UTF-8 kodludur. Her satır bir JSON nesnesidir. CSV biçimini dosya adına göre seçin. UTF-8 BOM işaretini okuyabilmek için Python’da utf-8-sig kullanılabilir.
+
+| results/ dosyaları | Sütun ayracı | Ondalık |
+|---|---|---|
+| leaderboard.csv ve session-means.csv | virgül | nokta |
+| TR100-*.csv | noktalı virgül | virgül |
+
+**Kayıt anahtarları**
+
+- answers.jsonl ve scores.jsonl için model, task, variant birleşimi benzersizdir. answer görünen son metindir. Boş yanıtlar da tutulur. Araç çağrıları steps dizisinde tool, arg, result alanlarını içerir.
+- turns.jsonl için model, task, mode, turn, source kullanılır. base ilk koşu, replay ise seçili tekrar kaydıdır. Tekrarlanan tüm konuşmalarda ilk turdan itibaren replay satırlarını kullanın. Aynı konuşmayı iki kez saymayın.
+- workflows.jsonl içindeki single, last, conversation ve turns hakem notlarıdır. single_score tek mesaj, final_score güncel çok turlu puandır. replay listesi hangi koşulun değiştirildiğini belirtir.
+- TR100-156 ve TR100-104 güncel görev çiftleri ve rol turlarıdır. TR100-72 ve TR100-48 yalnız arşivdir. TR100-comparison iki bölümün ayrı sonuçlarını verir. TR100-code-baseline ile TR100-code-updated dosyaları model, task, mode ile eşleşir. pairs tekrarları, ranking sıralamaları gösterir. [Ölçütler](workflows.md)
+- models.jsonl içindeki id kısa model kodudur. Bazı CSV tablolarında name kullanılır. session-means.csv içinde task_mean ana metin ortalaması, session_mean oturum ortalaması, delta ikinci değerden ilk değerin çıkarılmasıdır.
+- redacted=true görünen yedi kayıtta örnek e-posta, UUID veya haricî alıntı maskelendi. Puanlar maskelemeden önceki kayıtlar üzerinden verilmiştir.
 
 ## Görevler
 
@@ -32,4 +46,4 @@ Her modelde her iki metin biçimi eksiksiz olduğundan 200 satırın ortalaması
 
 ## Gizlilik ve kapsam
 
-Yayın paketi anonimleştirilmiş görevlerden ve seçilmiş alanlardan oluşturuldu. Oturum kimlikleri, dosya yolları, özel konuşmalar, gerekçe günlükleri, servis yanıtları ve kimlik bilgileri dahil edilmedi. Görevlerdeki örnek adlar ve dosya adları senaryonun parçasıdır. Gerçek kullanıcı bilgileriyle değiştirmeyin.
+Yayın paketi anonimleştirilmiş görevlerden ve seçilmiş alanlardan oluşturuldu. Oturum kimlikleri, kullanıcının yerel dosya yolları, özel konuşmalar, gerekçe günlükleri, ham servis günlükleri ve kimlik bilgileri dahil edilmedi. Görevlerdeki örnek adlar ve dosya adları senaryonun parçasıdır. Gerçek kullanıcı bilgileriyle değiştirmeyin.

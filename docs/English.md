@@ -1,5 +1,8 @@
 # TurkishRealWorldBench · TR100
 
+**v2.4** adds a [14-model comparison and a separate 30-task study](v24.md). Three task-matched examples raised the Kiraz adaptation’s mean from 42.33 with general examples to 70.33. We designed these examples after inspecting initial outcomes. The exploratory scores are separate from the original 13-model benchmark below.
+
+
 [All 13 models by task](../assets/workflows.svg) · [Audit and sensitivity checks in Turkish](audit.md). The audit reproduced score arithmetic and execution outcomes. Judge disagreements remain. Of 390 tool records, 62 contained blocked actions across 10 scenarios.
 
 ## Part II · Single message vs. four turns

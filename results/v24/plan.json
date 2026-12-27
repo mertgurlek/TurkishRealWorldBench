@@ -1,0 +1,302 @@
+[
+ {
+  "task": "CL28",
+  "variant": "gündelik",
+  "category": "Seçim",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CX35",
+  "variant": "yapılandırılmış",
+  "category": "Dönüşüm",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CX16",
+  "variant": "gündelik",
+  "category": "Muhakeme",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL16",
+  "variant": "yapılandırılmış",
+  "category": "Hesap",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL22",
+  "variant": "gündelik",
+  "category": "Seçim",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CL55",
+  "variant": "yapılandırılmış",
+  "category": "Dönüşüm",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CL15",
+  "variant": "gündelik",
+  "category": "Hesap",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CX36",
+  "variant": "yapılandırılmış",
+  "category": "Dönüşüm",
+  "order": [
+   2,
+   0,
+   1
+  ]
+ },
+ {
+  "task": "CX32",
+  "variant": "gündelik",
+  "category": "Muhakeme",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CX28",
+  "variant": "yapılandırılmış",
+  "category": "Yazım",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL39",
+  "variant": "gündelik",
+  "category": "Yazım",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CL11",
+  "variant": "yapılandırılmış",
+  "category": "Hesap",
+  "order": [
+   2,
+   0,
+   1
+  ]
+ },
+ {
+  "task": "CX48",
+  "variant": "gündelik",
+  "category": "Plan",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL31",
+  "variant": "yapılandırılmış",
+  "category": "Muhakeme",
+  "order": [
+   2,
+   0,
+   1
+  ]
+ },
+ {
+  "task": "CX20",
+  "variant": "gündelik",
+  "category": "Plan",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CX52",
+  "variant": "yapılandırılmış",
+  "category": "Dönüşüm",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL30",
+  "variant": "gündelik",
+  "category": "Seçim",
+  "order": [
+   2,
+   0,
+   1
+  ]
+ },
+ {
+  "task": "CX51",
+  "variant": "yapılandırılmış",
+  "category": "Plan",
+  "order": [
+   2,
+   0,
+   1
+  ]
+ },
+ {
+  "task": "CL36",
+  "variant": "gündelik",
+  "category": "Yazım",
+  "order": [
+   2,
+   0,
+   1
+  ]
+ },
+ {
+  "task": "CX47",
+  "variant": "yapılandırılmış",
+  "category": "Yazım",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL57",
+  "variant": "gündelik",
+  "category": "Hesap",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL35",
+  "variant": "yapılandırılmış",
+  "category": "Muhakeme",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CX49",
+  "variant": "gündelik",
+  "category": "Seçim",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CX59",
+  "variant": "yapılandırılmış",
+  "category": "Plan",
+  "order": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "task": "CL56",
+  "variant": "gündelik",
+  "category": "Plan",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CX31",
+  "variant": "yapılandırılmış",
+  "category": "Dönüşüm",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CX22",
+  "variant": "gündelik",
+  "category": "Hesap",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CX13",
+  "variant": "yapılandırılmış",
+  "category": "Muhakeme",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CL44",
+  "variant": "gündelik",
+  "category": "Yazım",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ },
+ {
+  "task": "CL53",
+  "variant": "yapılandırılmış",
+  "category": "Seçim",
+  "order": [
+   1,
+   2,
+   0
+  ]
+ }
+]

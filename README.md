@@ -1,12 +1,27 @@
 # TurkishRealWorldBench · TR100
 
-[v2.3.1](https://github.com/mertgurlek/TurkishRealWorldBench/releases/tag/v2.3.1) · [Veri kartı](DATASET_CARD.md) · [Lisans](LICENSE) · [Atıf](CITATION.cff) · [Çalıştırma](harness/README.md) · [Doğrulama](.github/workflows/verify.yml)
+[v2.4](https://github.com/mertgurlek/TurkishRealWorldBench/releases/tag/v2.4) · [Veri kartı](DATASET_CARD.md) · [Lisans](LICENSE) · [Atıf](CITATION.cff) · [Çalıştırma](harness/README.md) · [Doğrulama](.github/workflows/verify.yml)
 
 Özgün veri, rapor ve görseller **CC BY 4.0**, yazılım **MIT**. Üçüncü taraf içeriklerinin kapsamı için lisansı okuyun. Bu sürümde yeni model çağrısı veya yeniden puanlama yapılmadı.
 
+## v2.4 · Bilge ailesi ve örnek seçimi
+
+[14 modelin tablosu ve araştırma yöntemi](docs/v24.md) · [300 puan](results/v24/300-puan.csv) · [90 örnek](results/v24/eslesen.json) · [Deney planı](results/v24/plan.json)
+
+Alican Kiraz’ın Bilge 9B uyarlaması, 14 modelin ortak Terra değerlendirmesinde 100 metin görevinden ortalama **44,72** aldı. İlk 13 modelin özgün puanlarını koruduk. Aşağıdaki iki modelin ek deneyi ayrı bir ölçümdür.
+
+| 30 görev | Örneksiz | 1 genel | 1 eşleşen | 3 genel | 3 eşleşen |
+|---|---:|---:|---:|---:|---:|
+| Bilge Base | 8,67 | 25,67 | 35,46 | 34,17 | 60,25 |
+| Alican Kiraz | 50,25 | 31,33 | 46,67 | 42,33 | 70,33 |
+
+TÜBİTAK BİLGEM temel modeli geliştirdi. [Kıvılcım](https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR) ve Alican Kiraz’ın sürümleri bağımsız uyarlamalardır. Üç eşleşen örnekle Alican’ın puanı üç genel örneğe göre 28 puan yükseldi. Yeni örnekleri ilk sonuçları gördükten sonra hazırladık. Bu bulgu keşif amaçlıdır.
+
+## İlk araştırma · Özgün değerlendirme
+
 **I · 13 model, 100 Türkçe görev ve 30 araç senaryosu　/　II · 13 model, 12 görev ve 156 karşılaştırma**
 
-[Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [İki bölümün raporu · 28 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
+[Etkileşimli araştırma](https://www.mertgurlek.com/tr100) · [Birleşik rapor · 34 sayfa](reports/Turkce-Asistanlar-TR100.pdf) · [Bölüm I özeti](reports/TR100-Kisa-Ozet.pdf) · [Görev rehberi](reports/TR100-Gorev-Rehberi.pdf) · [English](docs/English.md)
 
 [![13 modelin 11 görev türündeki puanları](assets/workflows.svg)](https://www.mertgurlek.com/tr100#karsilastirma)
 
@@ -149,7 +164,7 @@ Ana sonuçlarda her metin görevi eşit ağırlıktadır. 50 Claude ve 21 Codex 
 
 Görevler tek bir kişinin çalışma alışkanlıklarını yansıtıyor. Aynı oturumdan gelen görevler ilişkili olabilir. Hakemler yapay zekâ modelleri ve puanlar insan denetimiyle doğrulanmadı. Küçük farkları kesin üstünlük olarak yorumlamayın. Bulut karşılaştırması seçilen üç ekonomik modelle sınırlı.
 
-**Sürüm** · TR100 v2.3.1 / R1 + U1 + W2 · Aralık 2026
+**Sürüm** · TR100 v2.4 / R1 + U1 + W2 · Aralık 2026
 
 **Atıf** · mertgurlek (2026). *TurkishRealWorldBench — TR100*. [GitHub](https://github.com/mertgurlek/TurkishRealWorldBench)
 

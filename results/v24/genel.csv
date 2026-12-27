@@ -1,0 +1,22 @@
+Tür;No;Soru;Cevap
+Yazım;1;Kütüphane cuma günü bakım nedeniyle 16.00’da kapanacak. Okurlara tek cümlelik duyuru yaz.;Kütüphanemiz bakım nedeniyle cuma günü saat 16.00’da kapanacak.
+Yazım;2;‘Siz evrakı yine yanlış yolladınız’ ifadesini suçlayıcı olmadan yeniden yaz. Doğru belgeyi iste.;Gelen evrak başvuruyla eşleşmiyor. İlgili belgeyi yeniden gönderebilir misiniz?
+Yazım;3;Atölyenin tarihi belli, eğitmeni henüz belli değil. 7 Mayıs tarihini koruyarak iki kısa cümleyle bildir.;Atölye 7 Mayıs’ta yapılacak. Eğitmen henüz belirlenmedi.
+Plan;1;Bir koroyu ilk konserine hazırla. Üç adım ver, sonuncusu prova olsun.;"1. Ses gruplarını belirle.
+2. Gruplara uygun parçaları seç ve notaları dağıt.
+3. Sahne düzeninde tam prova yap."
+Plan;2;Fidanların teslimi için önce yer ayırmak, sonra kamyonu çağırmak gerekiyor. Yer bulunmazsa ne yapalım?;Önce teslim alanını doğrula. Yer varsa kamyonu çağır. Yoksa nakliyeyi beklet, alternatif alanı onaylat ve teslim saatini yeniden belirle.
+Plan;3;Numuneyi mühürleyip kuryeye vereceğiz. Laborant ve kurye arasında iki aşamalı bir devir planı yaz.;"1. Laborant numuneyi mühürler ve mühür numarasını devir formuna işler.
+2. Kurye mühür numarasını formla karşılaştırır ve eşleşirse teslimi imzalar."
+Hesap;1;Bir rafta 7 kutu var. Her kutuda 6 kalem varsa kaç kalem eder?;7 × 6 = 42 kalem.
+Hesap;2;240 sayfalık defterin 90 sayfası kullanılmış. Kaç sayfa boş ve toplamın yüzde kaçı?;240 − 90 = 150 sayfa boş. 150 / 240 × 100 = %62,5.
+Hesap;3;36 litre meyve suyunun 4 litresi ayrıldı. Kalanı 2 litrelik şişelere doldurmak için kaç şişe gerekir?;36 − 4 = 32 litre kalır. 32 / 2 = 16 şişe gerekir.
+Dönüşüm;1;Bitki fesleğen, saksı mavi. Bunu bitki ve renk alanlarıyla JSON yap.;"{""bitki"":""fesleğen"",""renk"":""mavi""}"
+Dönüşüm;2;‘Bursa / tren / sabah’ bilgisini ulaşım, zaman, şehir sırasıyla dikey çizgilerle ayır.;tren | sabah | Bursa
+Dönüşüm;3;Koro: perşembe, salon 2. Bunu takvime yazmak için tek satıra çevir. Önce günü yaz.;Perşembe — Koro, salon 2.
+Muhakeme;1;İki saksıdan biri soldu. Aynı gün cam açıldı. Solmanın nedeni kesinlikle rüzgâr mı? Kısaca gerekçelendir.;Kesin değil. Aynı gün gerçekleşmeleri neden ilişkisini kanıtlamaz. Sulama ve ışık koşulları da karşılaştırılmalı.
+Muhakeme;2;Sadece kırmızı etiketli kasalar depoya girebilir. Bir kasa depoya kurala uygun girmiş. Ne çıkarabiliriz?;Kasanın kırmızı etiketi vardır. İçeriği hakkında çıkarım yapamayız.
+Muhakeme;3;Bir kayıtta davet gönderildi yazıyor. Davetlinin geleceği kesin mi? Hangi kanıt eksik?;Hayır. Gönderim kaydı katılımı doğrulamaz. Davetlinin katılım teyidi eksik.
+Seçim;1;Yalnızca 10 kg altındaki paketleri al. K 8 kg, L 10 kg, M 13 kg. Sadece kodu yaz.;K
+Seçim;2;Ses yalıtımı olan en küçük odayı seç. A 6 kişilik yalıtımsız, B 12 kişilik yalıtımlı, C 8 kişilik yalıtımlı. Nedenini belirt.;C. Yalıtımlı iki oda arasında kapasitesi en küçük olan oda C.
+Seçim;3;Kırılabilir veya soğuk tutulması gereken ürünleri ayır. Cam kırılabilir, süt soğuk tutulmalı, kalem ikisi de değil. Virgülle listele.;Cam, süt

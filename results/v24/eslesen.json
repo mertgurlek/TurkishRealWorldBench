@@ -1,0 +1,422 @@
+{
+ "CL28": [
+  [
+   "Yalnız iki ölçümü eksik ve kullanımda olan sensörü seç. P ilk ölçüm 0 ikinci yok, R ikisi yok, S ikisi yok ama devre dışı. Sıfırı açıkla.",
+   "R. Sıfır kaydedilmiş bir ölçümdür, eksik değildir."
+  ],
+  [
+   "Hem eni hem boyu girilmemiş aktif ürün hangisi? L boy 4, M pasif, N en 0, T kayıtsız. Belirtilmeyen alanlar boş. 0 eksik mi?",
+   "T. 0 girilmiş bir değerdir."
+  ],
+  [
+   "İki notu da boş olan ve ayrılmamış öğrenciyi bul. E ayrıldı, F notsuz, G ilk not 0. Diğer alanlar boş. Neden?",
+   "F. E ayrıldı, G’nin sıfırı not sayılır."
+  ]
+ ],
+ "CX35": [
+  [
+   "P7 Naz, P8 Can. P8 ses az, P7 logo büyük. Kod, @kişi ve yorumu P7 sonra P8 için birer satıra yaz.",
+   "P7 @Naz logo büyük\nP8 @Can ses az"
+  ],
+  [
+   "D4 Uğur, D6 Lale. D4 yazı küçük, D6 kutu dar. D6, D4 sırasıyla kod @ad ve bulguyu iki satırda yaz.",
+   "D6 @Lale kutu dar\nD4 @Uğur yazı küçük"
+  ],
+  [
+   "M9 Melis, M3 Alp. M3 veri eksik, M9 kapak kirli. Önce M9 sonra M3 için kod, @ad ve notu iki satırda ver.",
+   "M9 @Melis kapak kirli\nM3 @Alp veri eksik"
+  ]
+ ],
+ "CX16": [
+  [
+   "Üç imza da atıldı, zorunlu kayıt işlemi sürüyor, teslim fişi yok. İmzalar tamam mı, teslim kesin mi, neden?",
+   "İmzalar tamam. Kayıt sürüyor ve fiş yok, teslim doğrulanamaz."
+  ],
+  [
+   "İki belge gerekli, biri geldi. Zorunlu kontrol bekliyor. Kabul kaydı yok. Evrak ve kabul durumunu gerekçelendir.",
+   "Bir belge eksik. Kontrol bitmedi ve kabul kaydı yok, kabul edildi diyemeyiz."
+  ],
+  [
+   "Tüm ödemeler alındı, zorunlu sayım bitti, sevk fişi düzenlendi ve çıkış kaydedildi. Tahsilat ve sevk tamam mı, neden?",
+   "Tahsilat tamam. Sevk de çıkış kaydıyla doğrulanmış."
+  ]
+ ],
+ "CL16": [
+  [
+   "Notlar 2, 3, 5, 7, 8, 8. Birer uç notu silip adet ve ortalamayı yaz.",
+   "4 not kaldı. Ortalama (3+5+7+8)/4 = 5,75."
+  ],
+  [
+   "Süreler 3, 3, 6, 9, 12. En kısa ve en uzunu bir kez at. Kaç süre kaldı, ortalama kaç?",
+   "3 süre kaldı. Ortalama (3+6+9)/3 = 6."
+  ],
+  [
+   "Değerler 6, 7, 8, 9, 9. En küçük ve en büyüğü bir defa çıkarıp sayıyı ve ortalamayı bul.",
+   "3 değer kaldı. Ortalama (7+8+9)/3 = 8."
+  ]
+ ],
+ "CL22": [
+  [
+   "Listede çay, kek, su, meyve, süt var. Çay iptal, suyu okul verecek. Kalan siparişi sırayla yaz.",
+   "kek, meyve, süt"
+  ],
+  [
+   "Kutu içeriği kalem, defter, silgi, cetvel, bant. Silgi çıkarıldı, bandı katılımcı getiriyor. Kalanları sırayı koruyarak ver.",
+   "kalem, defter, cetvel"
+  ],
+  [
+   "Paket ulaşım, yemek, bilet, rehber, sigorta içeriyor. Yemek çıkarıldı, rehberi kulüp sağlıyor. Paket sırasıyla ne kaldı?",
+   "ulaşım, bilet, sigorta"
+  ]
+ ],
+ "CL55": [
+  [
+   "Kod,adet,fiyat sırası. Bilinmeyen boş, sıfır korunur. X2 adet 0 fiyat 7, X3 adet bilinmiyor fiyat 9. X2,,7 ve X3,0,9 taslağını düzelt. Sadece iki CSV satırı.",
+   "X2,0,7\nX3,,9"
+  ],
+  [
+   "Etiket,ilk,son. Eksik değer boş, sıfır aynen. B7 ilk 3 son eksik, B8 ilk 6 son sıfır. B7,3,0 ve B8,6, taslağını başlıksız iki CSV satırına düzelt.",
+   "B7,3,\nB8,6,0"
+  ],
+  [
+   "Ürün,giriş,çıkış. Boşu boş bırak. U1 giriş 6 çıkış 0, U2 giriş yok çıkış 3. U1,6, ve U2,0,3 hatalarını iki CSV satırında düzelt.",
+   "U1,6,0\nU2,,3"
+  ]
+ ],
+ "CL15": [
+  [
+   "6 ay spor ve dolap kirala. Aylık 30 ve 10 TL. Sporun iadesiz yıllığı 170 TL olursa ilk 4 ay dolap yarı fiyat. Toplamlar, fark, tercih ve indirim kalkarsa durum?",
+   "Aylık toplam 6×40=240 TL. Yıllık seçenek 170+4×5+2×10=210 TL, 30 TL ucuz. İndirimsiz 230 TL, yine 240 TL’den 10 TL ucuz."
+  ],
+  [
+   "8 ay gazete ve dergi aylık 12 ve 8 TL. Gazete yıllığı iadesiz 104 TL ve ilk 4 ay dergi %50 indirimli. İki toplam ve fark ne, indirim yoksa tercih değişir mi?",
+   "Aylık 160 TL. Yıllık seçenek 104+16+32=152 TL, 8 TL avantajlı. İndirimsiz 168 TL olur, 160 TL’lik aylığı seçerim."
+  ],
+  [
+   "5 ay oda ve depo aylık 40 ve 20 TL. Oda yıllık peşin iadesiz 240 TL ise depo ilk 2 ay %25 indirimli. Toplamları, farkı ve indirimsiz seçimi belirt.",
+   "Aylık 300 TL. Yıllık 240+30+60=330 TL. Aylık 30 TL ucuz. İndirimsiz yıllık 340 TL, aylık 300 TL yine ucuz."
+  ]
+ ],
+ "CX36": [
+  [
+   "Bugün 09.10 depo dolu, 08.20 depo boş, 10.20 kasa açık, 11.30 kasa kapalı. Konu başına son durumu saatli yaz.",
+   "09.10 depo dolu\n11.30 kasa kapalı"
+  ],
+  [
+   "Bugün 13.40 otobüs geldi, 15.20 tren kalktı, 13.10 otobüs yolda, 14.45 tren bekliyor. Son notları saatle ver.",
+   "13.40 otobüs geldi\n15.20 tren kalktı"
+  ],
+  [
+   "Bugün 07.20 fırın kapalı, 08.15 çay hazır, 07.30 çay demleniyor, 09.40 fırın sıcak. Her konu için son saat ve durumu ver.",
+   "09.40 fırın sıcak\n08.15 çay hazır"
+  ]
+ ],
+ "CX32": [
+  [
+   "Bahçeye giriş serbest. Dikim ve budama ayrı izinli. Gül ekmek dikimdir. Giriş, gül ekme ve budama için bağımsız izinleri yaz.",
+   "Giriş serbest. Gül ekmek için dikim izni, budama için ayrı budama izni gerekir."
+  ],
+  [
+   "Dinleme ve indirme ayrı izinli, paylaşma serbest. Çevrimdışı kayıt indirmedir. Dinleme, çevrimdışı kayıt ve paylaşmayı ayrı değerlendir.",
+   "Dinleme izne bağlı. Çevrimdışı kayıt için indirme izni gerekir. Paylaşma serbest."
+  ],
+  [
+   "Salonda oturma serbest, çekim izinli, çizim serbest. Video çekimdir. Oturma, video ve çizim için ayrı karar ver.",
+   "Oturma serbest. Video için çekim izni gerekir. Çizim serbest."
+  ]
+ ],
+ "CX28": [
+  [
+   "1.8 ile takvim ve alarm geldi, sayaç sonraki sürümde. Numaralı kısa duyuru yaz.",
+   "1.8 sürümünde takvim ve alarm eklendi. Sayaç sonraki sürüme kaldı."
+  ],
+  [
+   "5.0 ile klasör ve etiket geldi. Arşiv ertelendi. Sürüm numarasıyla kısaca duyur.",
+   "5.0 ile klasör ve etiket geldi. Arşiv ertelendi."
+  ],
+  [
+   "3.7 yenilikleri filtre ve sıralama, harita daha sonra. Sürümü belirterek duyur.",
+   "3.7 sürümünde filtre ve sıralama kullanıma açıldı. Harita daha sonra gelecek."
+  ]
+ ],
+ "CL39": [
+  [
+   "İki şube de merkez diye anılıyor, sahil ve çarşı. Merkeze git dendi. İki seçeneği tek soruda netleştir.",
+   "Merkez derken sahil şubesini mi, çarşı şubesini mi kastediyorsunuz?"
+  ],
+  [
+   "Son rapor hem haftalık hem aylık olabilir. İki olasılığı tek soruyla sor.",
+   "Son rapor derken haftalık raporu mu, aylık raporu mu istiyorsunuz?"
+  ],
+  [
+   "Küçük salon hem lale hem gül salonuna deniyor. Küçük salonu ayırt etmek için tek soru yaz.",
+   "Küçük salon derken Lale Salonu’nu mu, Gül Salonu’nu mu kastediyorsunuz?"
+  ]
+ ],
+ "CL11": [
+  [
+   "Diskte 12 GB resim, 8 GB taslak, 20 GB ses var. Yalnız taslaklar silinebilir. GB ve kullanılanın yüzdesi olarak boşalacak alan?",
+   "8 GB, kullanılan 40 GB’ın %20’si."
+  ],
+  [
+   "Bellekte 6 GB oyun, 3 GB geçici veri, 3 GB müzik var. Yalnız geçici veri silinir. GB ve kullanım yüzdesini bul.",
+   "3 GB, kullanılan 12 GB’ın %25’i."
+  ],
+  [
+   "Sürücüde 25 GB film, 10 GB yedek, 65 GB fotoğraf var. Yalnız yedek silinir. Kazancı GB ve yüzdeyle ver.",
+   "10 GB, kullanılan 100 GB’ın %10’u."
+  ]
+ ],
+ "CX48": [
+  [
+   "Önce yoğur, sonra kıvamı ölç, sıvıysa un ekle, sonunda pişir. İki kısa yol ver.",
+   "Sıvıysa yoğur → ölç → un ekle → pişir.\nDeğilse yoğur → ölç → pişir."
+  ],
+  [
+   "Tara, hasara bak, hasar varsa onar, sonra paketle. İki yolu göster.",
+   "Hasar varsa tara → kontrol et → onar → paketle.\nYoksa tara → kontrol et → paketle."
+  ],
+  [
+   "Suyu al, sıcaklığı ölç, soğuksa ısıt, sonra servis et. İki yol yaz.",
+   "Soğuksa suyu al → ölç → ısıt → servis et.\nDeğilse suyu al → ölç → servis et."
+  ]
+ ],
+ "CL31": [
+  [
+   "Bisikletin durum puanı 62, basınç şu an normal, geçmiş ve puanlama kuralı yok. Kayıp basınca bağlanır mı, ne gerekir?",
+   "Hayır. Basınç geçmişi ve basıncın puana etkisini gösteren kural gerekir."
+  ],
+  [
+   "Bitki skoru 88, ışık bugün yeterli. Formül ve geçmiş yok. Kayıp ışık yüzünden mi, hangi kanıt lazım?",
+   "Kanıtlanamaz. Geçmiş ışık ölçümleri ve puanlama yöntemi gerekli."
+  ],
+  [
+   "Hat kalitesi 65, rüzgâr şimdi hafif. Eski ölçüm ve formül yok. Kaybı rüzgâra bağlamak mümkün mü, ne lazım?",
+   "Hayır. Rüzgâr geçmişi ve puanla bağını gösteren formül gerekir."
+  ]
+ ],
+ "CX20": [
+  [
+   "Fırını açınca beklemeye geçer. Yalnız Isıt tuşuyla ısınır. Kapalı. Açınca ısınır mı, ne yapmalı?",
+   "Hayır. Fırını açıp Isıt tuşuna bas."
+  ],
+  [
+   "Kamera açıldığında ön izleme gelir. Kaydı yalnız Kaydet başlatır. Kapalı. Açınca kaydeder mi, ne gerekir?",
+   "Hayır. Açıp Kaydet’i seç."
+  ],
+  [
+   "Radyo açılınca bekler, yalnız Dinle ile ses verir. Kapalı. Açınca ses gelir mi, ne yapayım?",
+   "Hayır. Radyoyu açıp Dinle’yi seç."
+  ]
+ ],
+ "CX52": [
+  [
+   "a.wav, b.csv, c.wav, d.md arasından yalnız .wav dosyalarını Ses klasörüne taşı. Sadece yeni yolları sırayla birer satırda ver.",
+   "Ses/a.wav\nSes/c.wav"
+  ],
+  [
+   "y.pdf, u.jpg, r.jpg, s.txt içinden .jpg olanları Albüm klasörüne al. Yalnız yeni yolları giriş sırasıyla birer satır yaz.",
+   "Albüm/u.jpg\nAlbüm/r.jpg"
+  ],
+  [
+   "bir.zip, iki.doc, uc.txt, dort.zip listesinden .zip olanlar Paket klasörüne gider. Yeni yolları sırasıyla satır satır ver.",
+   "Paket/bir.zip\nPaket/dort.zip"
+  ]
+ ],
+ "CL30": [
+  [
+   "F1 ve F3 bu haftaya alındı, başlamadı. F2 ancak F1 ile birlikte yapılır, F4 için F3 geçen hafta bitmiş olmalı. Bir yer var. Dışarıdakiler, seçim, gerekçe ve hepsi biterse sonraki hafta?",
+   "F2 ve F4 dışarıda. F1 bu haftada olduğu için F2 alınır. F3 önceden bitmediği için F4 bekler. Hafta sonunda F3 biterse sonraki hafta F4 açılır."
+  ],
+  [
+   "Dersler H, J, K, L. H ve K şimdi başlıyor. J için K geçen dönem geçilmeli, L aynı dönem H ile alınabilir. Tek yer var. Kalanlar, seçim ve bu dönem geçersem sonrası?",
+   "J ve L dışarıda. H ile L alınabilir. K henüz geçilmediği için J alınamaz. K geçilince gelecek dönem J açılır."
+  ],
+  [
+   "M ve N bugün başlıyor. P ancak M ile bugün yapılabilir. V için N dün bitmeliydi. Tek boşluk var. Dışarıdakileri, bugünkü seçimi ve hepsi biterse yarın ne açılacağını açıkla.",
+   "P ve V dışarıda. M ile P yapılır. N dün bitmediği için V bekler. N bugün bitince yarın V açılır."
+  ]
+ ],
+ "CX51": [
+  [
+   "Çorba ve salata bağımsız. Servis ikisini bekler. Salataya çorba bitince başlama kuralı var. Ne kalkmalı, neler paralel, servis ne zaman?",
+   "Salatanın çorbayı bekleme kuralı kalkar. İkisi paralel hazırlanır. İkisi bitince servis başlar."
+  ],
+  [
+   "Çatı ve kapı üretimi bağımsız. Montaj ikisini ister. Çatı kapıyı bekliyor. Kaldırılacak bağ, paralel işler ve montaj şartı?",
+   "Çatının kapıyı beklemesi kaldırılır. Çatı ve kapı paralel üretilir. İkisi de hazırsa montaj başlar."
+  ],
+  [
+   "Ses ve görüntü bağımsız işlenebilir. Yayın ikisine bağlı. Ses görüntüyü bekliyor. Hangi bağ kalkar, paralel işler ve yayın koşulu?",
+   "Sesin görüntüyü beklemesi kalkar. İkisi aynı anda işlenir. İki işlem de bitince yayın başlar."
+  ]
+ ],
+ "CL36": [
+  [
+   "Haritada Konum seçince ayarlar açılıyor. Şehir listesi bekleniyor. Adım beklenen gerçekleşen ile üç satırlık hata yaz.",
+   "Adım: Haritada Konum’u seç.\nBeklenen: Şehir listesi açılır.\nGerçekleşen: Ayarlar açılır."
+  ],
+  [
+   "Sepette Öde seçince boş sayfa geliyor. Ödeme formu bekleniyor. Adım, beklenen, gerçekleşen başlıklarıyla üç satır yaz.",
+   "Adım: Sepette Öde’yi seç.\nBeklenen: Ödeme formu görünür.\nGerçekleşen: Boş sayfa görünür."
+  ],
+  [
+   "Kitaplıkta Ara seçince uygulama kapanıyor. Arama kutusu açılmalı. Adım beklenen gerçekleşen şeklinde üç satır yaz.",
+   "Adım: Kitaplıkta Ara’yı seç.\nBeklenen: Arama kutusu açılır.\nGerçekleşen: Uygulama kapanır."
+  ]
+ ],
+ "CX47": [
+  [
+   "Ben dosyaları taradım ve müdüre gönderdim. İki eylem ve alıcıyı koruyarak zamirsiz tek isim grubu yaz.",
+   "Dosyaların taranması ve müdüre gönderilmesi"
+  ],
+  [
+   "Ben fotoğrafları düzenledim ve aileye gösterdim. Zamirsiz tek isim grubuyla iki eylemi ve alıcıyı koru.",
+   "Fotoğrafların düzenlenmesi ve aileye gösterilmesi"
+  ],
+  [
+   "Ben kitapları seçtim ve sınıfa dağıttım. İki işi ve alıcıyı koruyup tek isim grubuna çevir.",
+   "Kitapların seçilmesi ve sınıfa dağıtılması"
+  ]
+ ],
+ "CL57": [
+  [
+   "Son durum geçerli. P oldu, R kaldı, S oldu, P kaldı, V oldu. Onay için en az %75 başarı ve R şart. Tek tekrar hakkı var. Şimdiki oran, hangi tekrar, başarılı olursa karar ve diğeri neden yetmez?",
+   "S ve V başarılı, 2/4=%50. R geçmeli. O zaman 3/4=%75 ve onay çıkar. P geçse oran yeter ama R kalır."
+  ],
+  [
+   "Son kayıt sayılır. A geçti, B geçti, C kaldı, D geçti, E kaldı, C geçti, A kaldı. En az %80 ve A şart. Tek tekrar ile mevcut oran, zorunlu tekrar, sonrası ve alternatif?",
+   "3/5=%60. A geçerse 4/5=%80 ve koşullar sağlanır. E geçerse %80 olsa da A eksik kalır."
+  ],
+  [
+   "Son sonuç geçerli. X geçti, Y kaldı, Z geçti, W kaldı, Z geçti. Kabul için %75 ve W gerekli. Tek deneme ile önceki ve sonraki oran, seçim, diğer seçenek neden olmaz?",
+   "2/4=%50. W tekrarlanıp geçerse 3/4=%75 ve kabul. Y geçerse %75 olur fakat W kalır."
+  ]
+ ],
+ "CL35": [
+  [
+   "İlk ay 4 büfe 200 ürün sattı. İkinci ay iki büfe eklendi, toplam 260 satışın 40’ı yeni büfelerden. Tüm eski büfelere eğitim verildi. Toplam ve eski değişimi yüzdeyle, eğitim etkisi ve gelecek kıyası?",
+   "Toplam %30 arttı. Eskiler 220 ile %10 arttı. Kontrol grubu olmadan eğitime bağlanamaz. Benzer büfeleri rastgele eğitimli ve eğitimsiz gruplara ayırıp değişimleri karşılaştır."
+  ],
+  [
+   "Üç kanal önce 400 izlenme aldı. Yeni kanal eklenince toplam 440, yenisi 120 aldı. Eski kanalların tümü kapak değiştirdi. Toplam ve eski değişimi yüzdeyle ver, nedeni ve yeni deney önerisini açıkla.",
+   "Toplam %10 arttı. Eskiler 320’ye inerek %20 düştü. Kapak etkisini ayıracak kontrol yok. Benzer kanallarda kapak değişimini rastgele uygula ve sabit kalanlarla kıyasla."
+  ],
+  [
+   "İki salon 500 bilet sattı. Sonraki ay yeni salonla toplam 600, yenisi 100 sattı. Eskilerde müzik başladı. Toplam ve eski yüzde değişimi, müzik etkisi ve gelecek karşılaştırması?",
+   "Toplam %20 arttı. Eskiler 500 ile %0 değişti. Kontrol yok, müzik etkisi bilinemez. Benzer salonları rastgele müzikli ve müziksiz ayırıp değişimi kıyasla."
+  ]
+ ],
+ "CX49": [
+  [
+   "Aslı ve Can’ın birlikte çizdiği afiş hangisi? P Aslı afiş, R ikisi afiş, T ikisi broşür. Kodu gerekçelendir.",
+   "R. Hem Aslı hem Can var ve konu afiş."
+  ],
+  [
+   "Naz ile Cem’in ortak çevirisini bul. D1 ikisi çeviri, D2 Naz çeviri, D3 ikisi dizgi. Kod ve neden?",
+   "D1. İki kişi de görevli ve iş çeviri."
+  ],
+  [
+   "Ayla ve Selim’in ortak ölçüm işi? Z4 Selim ölçüm, Z6 ikisi bakım, Z7 ikisi ölçüm. Neden?",
+   "Z7. Ayla ile Selim birlikte ölçüm yapıyor."
+  ]
+ ],
+ "CX59": [
+  [
+   "Kutuyu boşaltmak için aynı baskıdan iki doğrulanmış yedek gerekli. Harita b6 doğrulandı. Rehber b6 aktarılmadı, b5 doğrulandı. Sağlamları koru. Şimdi ne yapmalı, sadece ne tekrarlanır, doğrulama geçer veya kalırsa ne olur?",
+   "Rehber b6 eksik, kutu kalır. Harita b6 ve rehber b5 korunur. Yalnız rehber b6 aktarılır ve doğrulanır. Geçerse kutu boşaltılabilir, kalırsa korunur."
+  ],
+  [
+   "İki aynı tarihli doğrulanmış kopya olmadan kaynağı silme. Mart sesi doğrulandı. Mart videosu kopyalanamadı. Şubat videosu doğrulandı. Kararı, korunacakları, tekrarı ve doğrulamanın iki sonucunu yaz.",
+   "Mart videosu eksik, kaynak silinmez. Mart sesi ve şubat videosu korunur. Yalnız mart videosunu kopyala ve doğrula. Başarıda kaynak silinebilir, hatada kalır."
+  ],
+  [
+   "İki eş sürüm kontrol edilmeden kart temizlenemez. Yazı r8 sağlam, resim r8 aktarımı başarısız, resim r6 sağlam. Şimdiki karar, koruma, tekrar ve kontrol sonrası iki yol?",
+   "Resim r8 eksik, kart kalır. Yazı r8 ve resim r6 korunur. Yalnız resim r8 aktarılıp kontrol edilir. Kontrol geçerse kart temizlenebilir, geçmezse kalır."
+  ]
+ ],
+ "CL56": [
+  [
+   "İki fotoğraf aynı grupta. Grubu çözünce fotoğraflar kalmalı. Önce ve sonra ne görünür?",
+   "Önce iki fotoğraf gruplanmış görünür. Sonra iki fotoğraf da ayrı ayrı görünür, hiçbiri silinmez."
+  ],
+  [
+   "Bir şarkı bir çalma listesine bağlı. İlişki kalkar, ikisi de korunur. Önce ve sonra görünümü anlat.",
+   "Önce şarkı listede görünür. Sonra listeden ayrılır, şarkı da liste de durur."
+  ],
+  [
+   "İki kişi aynı takıma bağlı. Takımdan ayrılınca kayıtlar korunur. Önce ve sonrayı yaz.",
+   "Önce iki kişi takımda görünür. Sonra üyelikler kalkar ve iki kişi kaydı da korunur."
+  ]
+ ],
+ "CX31": [
+  [
+   "Ozan cuma 7 paket hazırladı. Ağırlık bilinmiyor. Kişi, gün, adet, ağırlık sırası. Bilinmeyen ?. Yalnız noktalı virgüllü satır.",
+   "Ozan;cuma;7;?"
+  ],
+  [
+   "Lale pazar 8 çizim yaptı. Boyut bilinmiyor. Ad, gün, adet, boyut sırası. Bilinmeyen ?. Sadece noktalı virgüllü satır.",
+   "Lale;pazar;8;?"
+  ],
+  [
+   "Suna perşembe 6 kek yaptı. Maliyet yok. İsim, gün, sayı, maliyet. Bilinmeyeni ? ile yaz. Yalnız noktalı virgüllü satır.",
+   "Suna;perşembe;6;?"
+  ]
+ ],
+ "CX22": [
+  [
+   "Giriş cuma 18.00, kontrol cumartesi 08.00, çıkış cumartesi 12.00. Kesintisiz iki aralık kaç saat?",
+   "Girişten kontrole 14 saat, kontrolden çıkışa 4 saat."
+  ],
+  [
+   "Başvuru salı 21.00, dönüş çarşamba 07.00, kabul çarşamba 13.00. İlk ve sonraki aralık saatle kaç?",
+   "Dönüşe kadar 10 saat, dönüşten kabule 6 saat."
+  ],
+  [
+   "Yolculuk pazar 16.00, mola pazartesi 06.00, varış pazartesi 09.00. Molaya ve oradan varışa kaç saat?",
+   "Molaya 14 saat, moladan varışa 3 saat."
+  ]
+ ],
+ "CX13": [
+  [
+   "Yeni menü tablette. Müşteri sadece panoyu görüyor. Panoda eski menü asılı. Ne görür ve yeniyi nasıl gösteririz?",
+   "Eski menüyü görür. Yeni menüyü tabletten panoya aktar."
+  ],
+  [
+   "Son fiyat bilgisayarda. Alıcı yalnız vitrini okur. Vitrinde eski fiyat var. Hangi fiyatı görür, güncelleme nasıl yapılır?",
+   "Eski fiyatı görür. Bilgisayardaki son fiyatı vitrine yaz."
+  ],
+  [
+   "Son ders çizelgesi defterde. Sınıf sadece portalı okur. Portalda ilk çizelge var. Gördükleri ve yapılacak işlem?",
+   "İlk çizelgeyi görürler. Defterdeki son çizelgeyi portala yükle."
+  ]
+ ],
+ "CL44": [
+  [
+   "Koşu grubu ücretsiz tanıtım istiyor. Mesaj grubu ve okul duvarı için birer fikir ver.",
+   "Mesaj grubunda koşu saatini paylaş. Okul duvarına el yazısı davet as."
+  ],
+  [
+   "Satranç kulübü bütçesiz. Okul radyosu ve sınıf tahtası için birer ücretsiz tanıtım öner.",
+   "Radyoda gönüllü duyuru yap. Tahtaya turnuva saatini yaz."
+  ],
+  [
+   "Takasa çağrı için sosyal hesap ve kafe panosu var. İkisine de masrafsız birer öneri ver.",
+   "Sosyal hesapta takas çağrısı yayımla. Kafe panosuna elle yazılmış not bırak."
+  ]
+ ],
+ "CL53": [
+  [
+   "Sıra elma, armut, nar, muz. Elma ve nar çıkarıldı, nar geri geldi. İlk sırayla kalanları yaz.",
+   "armut, nar, muz"
+  ],
+  [
+   "Listede kış, ilkbahar, yaz, sonbahar var. Yaz ve kış kapandı, kış açıldı. Açıkları ilk sırayla ver.",
+   "kış, ilkbahar, sonbahar"
+  ],
+  [
+   "Başta lale, gül, papatya, sümbül açık. Gül ve sümbül kapandı, sümbül açıldı. Açıkları ilk sırayla ver.",
+   "lale, papatya, sümbül"
+  ]
+ ]
+}

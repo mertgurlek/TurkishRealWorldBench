@@ -23,5 +23,6 @@ jobs:
           python scripts/verify_workflows.py
           python scripts/verify_code_metrics.py
           python scripts/verify_release.py
+          python scripts/verify_v24.py
           node --check harness/tools.mjs
           node scripts/verify_bootstrap.cjs

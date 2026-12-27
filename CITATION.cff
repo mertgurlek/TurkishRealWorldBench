@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: "Gürlek"
     given-names: "Mert"
-version: "2.3.1"
+version: "2.4"
 license: CC-BY-4.0
-url: "https://github.com/mertgurlek/TurkishRealWorldBench/releases/tag/v2.3.1"
+url: "https://github.com/mertgurlek/TurkishRealWorldBench/releases/tag/v2.4"
 repository-code: "https://github.com/mertgurlek/TurkishRealWorldBench"

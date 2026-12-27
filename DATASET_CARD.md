@@ -1,6 +1,8 @@
 # TR100 · Türkçe gerçek kullanım görevleri
 
-**v2.3.1 · Türkçe · Aralık 2026 · Mert Gürlek**
+**v2.4 · Türkçe · Aralık 2026 · Mert Gürlek**
+
+[Ek çalışmada](docs/v24.md) 14 modelin ortak hakem ortalamalarını, Base ve Alican Kiraz’ın 230’ar puanını ve 30 görev × 2 model × 5 koşul tablosunu yayımladık. 60 örneksiz kayıt tam koşuyla ortaktır. Ek deney önceki 13 modelin ölçümlerini değiştirmez. Aşağıdaki özgün veri tanımı ilk iki bölüm içindir.
 
 [Veri sözlüğü](docs/data.md) · [Protokol ve çalıştırma](harness/README.md) · [Atıf](CITATION.cff) · [Lisans](LICENSE)
 
